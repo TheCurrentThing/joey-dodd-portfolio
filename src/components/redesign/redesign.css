@@ -952,7 +952,8 @@
   display: inline-block;
   width: .13em;
   height: .13em;
-  margin-left: .035em;
+  /* Clears the headings' negative tracking (-0.065em to -0.075em) so the dot never touches the letter. */
+  margin-left: .11em;
   border-radius: 50%;
   background: var(--ink);
   overflow: hidden;
