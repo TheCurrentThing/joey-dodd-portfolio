@@ -81,11 +81,24 @@ export default function CaseStudyView({
   const screens = caseStudy.screens.map((screen, index) => ({ screen, index }));
   const [hero, ...rest] = screens;
   const rows = groupScreens(rest);
-  const items: LightboxItem[] = caseStudy.screens.map((screen) => ({
-    src: screen.image_url,
-    alt: screen.caption || project.title,
-    caption: screen.caption,
-  }));
+  const galleryGroups = caseStudy.gallery?.groups.filter((group) => group.images.length > 0) ?? [];
+  const galleryArt = galleryGroups.flatMap((group) =>
+    group.images.map((image) => ({ ...image, group: group.heading })),
+  );
+  // Gallery images follow the screens in the viewer, so arrows run through everything in page order.
+  const items: LightboxItem[] = [
+    ...caseStudy.screens.map((screen) => ({
+      src: screen.image_url,
+      alt: screen.caption || project.title,
+      caption: screen.caption,
+    })),
+    ...galleryArt.map((image) => ({
+      src: image.image_url,
+      alt: image.caption || project.title,
+      caption: [image.group, image.caption].filter(Boolean).join(" · "),
+    })),
+  ];
+  const galleryStart = caseStudy.screens.length;
   const meta = [
     { label: "Role", value: caseStudy.role },
     { label: "Timeline", value: caseStudy.timeline },
@@ -174,6 +187,44 @@ export default function CaseStudyView({
                   {screen.caption && <figcaption>{screen.caption}</figcaption>}
                 </figure>
               ))}
+            </div>
+          ))}
+        </section>
+      )}
+
+      {caseStudy.gallery && galleryArt.length > 0 && (
+        <section className="rd-shell rd-study-gallery" aria-labelledby="gallery-heading">
+          <div className="rd-study-gallery-head">
+            <h2 id="gallery-heading">
+              {caseStudy.gallery.heading}
+              <span className="rd-period rd-period-accent">.</span>
+            </h2>
+            {caseStudy.gallery.body && (
+              <div className="rd-study-prose">
+                <Paragraphs text={caseStudy.gallery.body} />
+              </div>
+            )}
+          </div>
+          {galleryGroups.map((group) => (
+            <div key={group.heading} className="rd-study-gallery-group">
+              <h3 className="rd-eyebrow">{group.heading}</h3>
+              <ul>
+                {group.images.map((image) => {
+                  const index = galleryStart + galleryArt.findIndex((art) => art.image_url === image.image_url);
+                  return (
+                    <li key={image.image_url}>
+                      <button
+                        type="button"
+                        className="rd-detail-tile"
+                        onClick={() => setViewing(index)}
+                        aria-label={`View full size: ${image.caption || group.heading}`}
+                      >
+                        <img src={image.image_url} alt={image.caption} loading="lazy" />
+                      </button>
+                    </li>
+                  );
+                })}
+              </ul>
             </div>
           ))}
         </section>

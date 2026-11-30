@@ -25,6 +25,19 @@ export type CaseStudySection = {
   body: string;
 };
 
+/** An illustration in a case study's gallery; the caption shows in the full-size viewer. */
+export type CaseStudyArt = {
+  image_url: string;
+  caption: string;
+};
+
+/** Optional gallery of supporting art, in titled groups (e.g. one per book). Edited in the seed JSON. */
+export type CaseStudyGallery = {
+  heading: string;
+  body: string;
+  groups: { heading: string; images: CaseStudyArt[] }[];
+};
+
 /**
  * Product design case study, stored in projects.case_study (jsonb).
  * A project with a case study renders as a case study page instead of a gallery.
@@ -39,6 +52,7 @@ export type CaseStudy = {
   problem: string;
   process: CaseStudySection[];
   screens: CaseStudyScreen[];
+  gallery?: CaseStudyGallery;
   outcome: string;
 };
 

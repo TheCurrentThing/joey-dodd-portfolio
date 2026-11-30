@@ -277,32 +277,36 @@
     "title": "The Last Readers",
     "slug": "the-last-readers",
     "category": "Product Design / UX/UI",
-    "description": "An interactive graphic novel that teaches close reading in Amplify Reading 6–8.",
+    "description": "The interactive graphic novel inside Amplify's Boost Close Reading: three books, 22 chapters, illustrated over two and a half years.",
     "thumbnail_url": "/case-studies/the-last-readers/cover.jpg",
     "case_study": {
-      "role": "Illustrator, with UX contributions (art direction: Chris Kalb)",
-      "timeline": "2019",
-      "platform": "Digital reading program (Amplify Education)",
-      "tools": ["Illustration", "Sequential art", "UX"],
-      "live_url": "https://amplify.com/programs/amplify-reading-6-8/details/",
-      "summary": "The Last Readers is the interactive graphic novel at the heart of Amplify Reading 6–8, a digital program that teaches middle schoolers to question everything they read. I illustrated the three-book series and helped build the experience around it.",
-      "problem": "Close reading is hard to make compelling for 6th to 8th graders, and most reading supplements teach it through assessment questions and feedback alone.\n\nAmplify's answer was a story: a dystopian future run by Machines, where people are told what to read and what to think. Students are recruited into the rebellion, and understanding every article, billboard, speech and poem in the story becomes essential to the plot.",
+      "role": "Illustrator; instruction screens and chapter flow (art direction: Chris Kalb)",
+      "timeline": "2018–2020, about 2.5 years",
+      "platform": "Digital reading program, grades 6–8 (Amplify Education)",
+      "tools": ["Illustration", "Sequential art", "Instructional UX"],
+      "live_url": "https://amplify.com/programs/boost-close-reading/",
+      "summary": "The Last Readers is the interactive graphic novel at the heart of Amplify's Boost Close Reading (first released as Amplify Reading 6–8), a program that teaches middle schoolers to question everything they read. Over two and a half years I illustrated all three books, 22 chapters in all, and designed the instruction screens and chapter flow that carry students from story to lesson and back.",
+      "problem": "Close reading is hard to make compelling for 6th to 8th graders, and most reading supplements teach it through assessment questions and feedback alone.\n\nAmplify's answer was a story: a dystopian future run by Machines, where people are told what to read and what to think. Students are recruited into the rebellion, and understanding every article, billboard, speech and poem becomes essential to the plot. The art and the screens had to make that world worth reading for, and teach a demanding skill in every chapter without breaking the story.",
       "process": [
         {
-          "heading": "A world worth reading for",
-          "body": "The art had to make a world where reading is dangerous feel real: the cool, hushed scenes of the readers in hiding against the red, mechanical spaces of the Machines. Each chapter opens and closes on illustrated pages that carry the story forward."
+          "heading": "A story that grows with the reader",
+          "body": "The three books trace the rebellion's arc: Illumination, Transformation and Insurrection. The art follows it, from the cool, hushed scenes of readers in hiding to open revolt in the red, mechanical spaces of the Machines. Each chapter opens and closes on illustrated pages that carry the story forward."
         },
         {
-          "heading": "Story and lesson as one experience",
-          "body": "Each mission moves through three steps: interactive instruction with digital manipulatives, guided close reading of a complex text, then a creative task where students make new content that solves a problem in the story. The illustrated story frames every step."
+          "heading": "One skill per chapter, inside the plot",
+          "body": "Each of the 22 chapters teaches one skill, from claims and evidence to pathos, logos, ethos, fallacies and dialectic, and the story gives students a reason to use it. Book 1 ends with students writing an original protest text for the rebellion."
+        },
+        {
+          "heading": "Instruction screens and chapter flow",
+          "body": "I designed the instruction screens and the flow through each chapter: interactive instruction with digital manipulatives, guided close reading of a complex text, then a creative task that solves a problem in the story. The story frames every step, so a lesson never feels like leaving the book."
         },
         {
           "heading": "Built for independent work",
-          "body": "Students work through the chapters on their own, in order, about an hour each, while teachers use the time for small groups. The experience had to keep a middle schooler oriented and motivated without a teacher at their shoulder."
+          "body": "Students work through the chapters on their own, in order, about an hour each, while teachers use the time for small groups. The flow had to keep a middle schooler oriented and motivated without a teacher at their shoulder, on both the Core path and the Extra Support path for English learners and struggling readers."
         },
         {
-          "heading": "Three books, one visual language",
-          "body": "Across three books, with art direction by Chris Kalb, the series keeps a consistent cast and palette so students recognize characters and places from chapter to chapter."
+          "heading": "One cast across three books",
+          "body": "With art direction by Chris Kalb, I illustrated the series' whole world, from the hero in the red hoodie to the Machines' giant robots, neon cities, deserts and storm-wrecked ships, keeping characters and places recognizable from the first chapter to the last."
         }
       ],
       "screens": [
@@ -314,7 +318,50 @@
         { "image_url": "/case-studies/the-last-readers/05-ch21-intro-1.jpg", "caption": "Chapter 21 intro, page 1.", "device": "print" },
         { "image_url": "/case-studies/the-last-readers/07-ch21-outro-1.jpg", "caption": "Chapter 21 outro.", "device": "print" }
       ],
-      "outcome": "The Last Readers ships as the core of Amplify Reading 6–8, used in classrooms to reinforce close reading, prepare for text-dependent test questions, and for homework, intervention and summer programs. It runs at Core and Extra Support levels, the latter adapted for students reading below grade level or learning English."
+      "gallery": {
+        "heading": "The world",
+        "body": "Twenty-two illustrations from across the three books, as Amplify shows them today: the Machines' cities and screens, the rebellion's hideouts, and the long road from hiding to open revolt.",
+        "groups": [
+          {
+            "heading": "Book 1: Illumination",
+            "images": [
+              { "image_url": "/case-studies/the-last-readers/world/tlr-101.jpg", "caption": "Rows of citizens plugged into the Machines' screens." },
+              { "image_url": "/case-studies/the-last-readers/world/tlr-102.jpg", "caption": "The hero in the red hoodie." },
+              { "image_url": "/case-studies/the-last-readers/world/tlr-103.jpg", "caption": "A crowd reads what it's told under the \"Optimal\" sign." },
+              { "image_url": "/case-studies/the-last-readers/world/tlr-104.jpg", "caption": "Face to face with a Machine in the scrapyard." },
+              { "image_url": "/case-studies/the-last-readers/world/tlr-105.jpg", "caption": "A chase past the \"Obey and be free\" sign." },
+              { "image_url": "/case-studies/the-last-readers/world/tlr-106.jpg", "caption": "A hooded rebel with a glowing mechanical arm." },
+              { "image_url": "/case-studies/the-last-readers/world/tlr-107.jpg", "caption": "A reader in the Machines' chair room." },
+              { "image_url": "/case-studies/the-last-readers/world/tlr-108.jpg", "caption": "The hero and two allies in the city." }
+            ]
+          },
+          {
+            "heading": "Book 2: Transformation",
+            "images": [
+              { "image_url": "/case-studies/the-last-readers/world/tlr-201.jpg", "caption": "Two armored reptile allies." },
+              { "image_url": "/case-studies/the-last-readers/world/tlr-202.jpg", "caption": "Inside the Machines' network." },
+              { "image_url": "/case-studies/the-last-readers/world/tlr-203.jpg", "caption": "A meeting in a cave." },
+              { "image_url": "/case-studies/the-last-readers/world/tlr-204.jpg", "caption": "The rebels cross the desert." },
+              { "image_url": "/case-studies/the-last-readers/world/tlr-205.jpg", "caption": "Animal fighters lead the charge." },
+              { "image_url": "/case-studies/the-last-readers/world/tlr-206.jpg", "caption": "Warriors rise from the waves." },
+              { "image_url": "/case-studies/the-last-readers/world/tlr-207.jpg", "caption": "Calling down lightning on a storm-swept cliff." },
+              { "image_url": "/case-studies/the-last-readers/world/tlr-208.jpg", "caption": "A dragon-prowed ship in the rain." }
+            ]
+          },
+          {
+            "heading": "Book 3: Insurrection",
+            "images": [
+              { "image_url": "/case-studies/the-last-readers/world/tlr-301.jpg", "caption": "Under the spotlight in a red-lit room." },
+              { "image_url": "/case-studies/the-last-readers/world/tlr-302.jpg", "caption": "Winged figures over the night city." },
+              { "image_url": "/case-studies/the-last-readers/world/tlr-303.jpg", "caption": "A standoff in the dark." },
+              { "image_url": "/case-studies/the-last-readers/world/tlr-304.jpg", "caption": "Code and the Machines' symbol." },
+              { "image_url": "/case-studies/the-last-readers/world/tlr-305.jpg", "caption": "The Machines' furnace." },
+              { "image_url": "/case-studies/the-last-readers/world/tlr-306.jpg", "caption": "The rebellion fights back." }
+            ]
+          }
+        ]
+      },
+      "outcome": "The Last Readers ships today as the core of Amplify's Boost Close Reading for grades 6–8, used for close-reading instruction, test preparation, homework, intervention and summer programs. The program holds Digital Promise's Research-Based Design and Learner Variability certifications.\n\nAround the story, teachers get a dashboard that shows where each student is struggling, and students get a practice mode with hundreds of authentic texts to keep sharpening the skills the books teach."
     }
   }
 ]

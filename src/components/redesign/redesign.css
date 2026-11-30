@@ -1375,6 +1375,46 @@
   margin-top: 0;
 }
 
+/* Case study gallery (e.g. one group per book) */
+.rd-study-gallery {
+  padding-top: 32px;
+  padding-bottom: 72px;
+}
+.rd-study-gallery-head {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 8%;
+  margin-bottom: 40px;
+}
+.rd-study-gallery-head h2 {
+  font-family: Arial, sans-serif;
+  font-weight: 700;
+  font-size: clamp(2rem, 4.2vw, 3.6rem);
+  letter-spacing: -0.06em;
+  line-height: 1.05;
+}
+.rd-study-gallery-group {
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+  margin-top: 40px;
+}
+.rd-study-gallery-group ul {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.rd-study-gallery-group .rd-detail-tile {
+  margin: 0;
+  aspect-ratio: 640 / 426;
+}
+.rd-study-gallery-group .rd-detail-tile > img {
+  height: 100%;
+  object-fit: cover;
+}
+
 /* Device frames */
 .rd-device {
   display: block;
@@ -1744,6 +1784,14 @@
     padding-top: 72px;
   }
   /* Phones and tablets: email, then the form, then links and location. */
+  .rd-study-gallery-head {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .rd-study-gallery-group ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
   .rd-contact-grid {
     grid-template-columns: 1fr;
     grid-template-rows: none;
