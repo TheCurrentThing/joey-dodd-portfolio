@@ -1517,6 +1517,187 @@
   right: 16px;
 }
 
+/* Contact */
+.rd-footer.is-compact {
+  padding-top: 28px;
+}
+.rd-footer.is-compact .rd-footer-bottom {
+  border-top: 0;
+  padding-top: 0;
+}
+.rd-contact-hero {
+  padding-block: 56px 48px;
+}
+.rd-contact-hero h1 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 900;
+  font-size: clamp(3.5rem, 9vw, 8rem);
+  letter-spacing: -0.07em;
+  line-height: 0.92;
+  margin: 18px 0 24px;
+}
+.rd-contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 8%;
+  border-top: 1px solid var(--line);
+  padding-block: 40px 96px;
+}
+.rd-contact-email {
+  display: inline-block;
+  margin-top: 10px;
+  font-family: Arial, sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.4rem, 2.6vw, 2.25rem);
+  letter-spacing: -0.045em;
+  line-height: 1.15;
+  border-bottom: 2px solid var(--accent);
+  overflow-wrap: anywhere;
+}
+.rd-contact-email:hover {
+  color: var(--accent);
+}
+.rd-contact-label {
+  margin-top: 44px;
+}
+.rd-contact-links {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+  border-top: 1px solid var(--line);
+}
+.rd-contact-links a {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 0;
+  min-height: 44px;
+  border-bottom: 1px solid var(--line);
+  font-size: 1.0625rem;
+}
+.rd-contact-links a span {
+  color: var(--accent);
+}
+.rd-contact-links a:hover {
+  color: var(--accent);
+}
+.rd-contact-place {
+  margin-top: 10px;
+  font-size: 1rem;
+  color: #3d3b36;
+}
+.rd-form {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+.rd-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+.rd-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.rd-field label {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #5d5b55;
+}
+.rd-field label span {
+  color: var(--accent);
+}
+.rd-field input,
+.rd-field textarea {
+  font: inherit;
+  font-size: 1.0625rem;
+  color: var(--ink);
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid #8f8b81;
+  border-radius: 0;
+  padding: 10px 0;
+  min-height: 44px;
+  resize: vertical;
+}
+.rd-field textarea {
+  border: 1px solid #8f8b81;
+  padding: 12px 14px;
+  margin-top: 4px;
+}
+.rd-field input::placeholder,
+.rd-field textarea::placeholder {
+  color: #8f8b81;
+}
+.redesign .rd-field input:focus-visible,
+.redesign .rd-field textarea:focus-visible {
+  outline: none;
+  border-color: var(--ink);
+  box-shadow: 0 2px 0 var(--accent);
+}
+.redesign .rd-field textarea:focus-visible {
+  box-shadow: 0 0 0 2px var(--accent);
+}
+.rd-field.has-error input,
+.rd-field.has-error textarea {
+  border-color: var(--accent);
+}
+.rd-field-error {
+  font-size: 0.875rem;
+  color: var(--accent);
+}
+.rd-form-submit {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.rd-form-submit .rd-contact {
+  border: 0;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 16px 26px;
+  min-height: 44px;
+}
+.rd-form-submit .rd-contact:hover {
+  background: var(--accent);
+}
+.rd-form-submit p {
+  font-size: 0.875rem;
+  color: #5d5b55;
+}
+.rd-contact-done {
+  background: #e4e1d8;
+  padding: clamp(28px, 5vw, 56px);
+}
+.rd-contact-done h2 {
+  font-family: Arial, sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.75rem, 3.2vw, 2.75rem);
+  letter-spacing: -0.055em;
+  line-height: 1.08;
+  margin: 12px 0 16px;
+}
+.rd-contact-done p:not(.rd-eyebrow) {
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: #3d3b36;
+  margin-bottom: 20px;
+  max-width: 520px;
+}
+.rd-contact-done a {
+  border-bottom: 1px solid currentColor;
+}
+.rd-contact-done button.rd-text-link {
+  background: none;
+  border: 0;
+  border-bottom: 1px solid currentColor;
+  padding-inline: 0;
+}
+
 @media (max-width: 1100px) {
   .rd-index-grid-studies {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1537,6 +1718,18 @@
   }
   .rd-study-block {
     padding-top: 72px;
+  }
+  .rd-contact-grid {
+    grid-template-columns: 1fr;
+    gap: 56px;
+  }
+}
+@media (max-width: 600px) {
+  .rd-contact-hero {
+    padding-block: 36px 32px;
+  }
+  .rd-form-row {
+    grid-template-columns: 1fr;
   }
 }
 @media (max-width: 600px) {

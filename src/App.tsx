@@ -25,7 +25,8 @@ import Footer from "./components/Footer";
 function AppContent() {
   const { pathname } = useLocation();
   // Pages already moved to the redesign; the rest keep the original chrome until they are redesigned.
-  const redesigned = pathname === "/" || pathname === "/portfolio" || pathname.startsWith("/portfolio/");
+  const redesigned =
+    pathname === "/" || pathname === "/contact" || pathname === "/portfolio" || pathname.startsWith("/portfolio/");
   return (
     <div className={redesigned ? "redesign min-h-screen" : "min-h-screen bg-gray-900 text-white"}>
       {redesigned ? <PortfolioNavigation /> : <NavBar />}
