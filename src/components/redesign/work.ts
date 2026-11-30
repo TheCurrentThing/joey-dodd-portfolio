@@ -4,6 +4,8 @@ export type SelectedWork = {
   slug: string;
   title: string;
   discipline: Discipline;
+  /** Other disciplines the project spans; it shows under these filters too. Keep in step with its CMS category. */
+  alsoIn?: Discipline[];
   image: string;
   alt: string;
   description: string;
@@ -18,6 +20,7 @@ export const selectedWork: SelectedWork[] = [
     slug: "transformers",
     title: "Transformers: Shattered Glass",
     discipline: "Commercial",
+    alsoIn: ["Illustration"],
     image: "/redesign/shattered-glass-blaster.jpg",
     alt: "Blaster illustrated in electric pink, purple and blue",
     result: "/redesign/shattered-glass-packaging.jpg",
@@ -44,6 +47,7 @@ export const selectedWork: SelectedWork[] = [
     slug: "the-last-readers",
     title: "The Last Readers",
     discipline: "Illustration",
+    alsoIn: ["Digital"],
     image: "/case-studies/the-last-readers/cover.jpg",
     alt: "Illustrated pages from The Last Readers, in deep blue and vivid red",
     description:
@@ -79,6 +83,7 @@ export const selectedWork: SelectedWork[] = [
     slug: "kosaka-us",
     title: "Kosaka",
     discipline: "Brand",
+    alsoIn: ["Digital"],
     image: "/case-studies/kosaka-us/cover.jpg",
     alt: "Kosaka’s visual identity and ecommerce website presentation",
     description:

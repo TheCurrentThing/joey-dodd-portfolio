@@ -3,7 +3,8 @@ import { Link, useSearchParams } from "react-router-dom";
 import type { Project } from "../types/project";
 import { projects } from "../lib/database";
 import { disciplines, disciplineLabels, type Discipline } from "../components/redesign/work";
-import { disciplineOf, orderProjects } from "../components/redesign/portfolio";
+import { disciplineOf, inDiscipline, orderProjects } from "../components/redesign/portfolio";
+import { usePageTitle } from "../lib/usePageTitle";
 import "../components/redesign/redesign.css";
 
 function Thumb({ project }: { project: Project }) {
@@ -74,6 +75,7 @@ export default function PortfolioPage() {
   const [search, setSearch] = useSearchParams();
   const requested = search.get("discipline") as Discipline;
   const active: Discipline = disciplines.includes(requested) ? requested : "All";
+  usePageTitle(active === "All" ? "Portfolio" : `${disciplineLabels[active]} · Portfolio`);
 
   useEffect(() => {
     let mounted = true;
@@ -94,11 +96,9 @@ export default function PortfolioPage() {
     window.scrollTo(0, 0);
   }, []);
 
-  const inFilter = (project: Project) => active === "All" || disciplineOf(project) === active;
-  const studies = all.filter((project) => project.case_study && inFilter(project));
-  const art = all.filter((project) => !project.case_study && inFilter(project));
-  const countFor = (discipline: Discipline) =>
-    discipline === "All" ? all.length : all.filter((project) => disciplineOf(project) === discipline).length;
+  const studies = all.filter((project) => project.case_study && inDiscipline(project, active));
+  const art = all.filter((project) => !project.case_study && inDiscipline(project, active));
+  const countFor = (discipline: Discipline) => all.filter((project) => inDiscipline(project, discipline)).length;
 
   return (
     <div className="redesign rd-index">

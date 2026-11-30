@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { usePageTitle } from "../lib/usePageTitle";
 import "../components/redesign/redesign.css";
 
 const EMAIL = "joeydodd@gmail.com";
@@ -15,6 +16,7 @@ export default function ContactPage() {
   const [opened, setOpened] = useState(false);
   const [formData, setFormData] = useState<FormState>({ name: "", email: "", subject: "", message: "" });
   const [errors, setErrors] = useState<Partial<Record<keyof FormState, string>>>({});
+  usePageTitle("Contact");
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -64,35 +66,21 @@ export default function ContactPage() {
       </section>
 
       <div className="rd-shell rd-contact-grid">
-        <aside className="rd-contact-direct" aria-label="Contact details">
+        <div className="rd-contact-direct">
           <p className="rd-eyebrow">Email</p>
           <a className="rd-contact-email" href={`mailto:${EMAIL}`}>
             {EMAIL}
           </a>
-          <p className="rd-eyebrow rd-contact-label">Elsewhere</p>
-          <ul className="rd-contact-links">
-            {ELSEWHERE.map((link) => (
-              <li key={link.label}>
-                <a href={link.href} target="_blank" rel="noopener noreferrer">
-                  {link.label}
-                  <span aria-hidden="true">↗</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-          <p className="rd-eyebrow rd-contact-label">Based in</p>
-          <p className="rd-contact-place">Peoria, Illinois · Working everywhere</p>
-        </aside>
-
+        </div>
         <div className="rd-contact-form-wrap">
           {opened ? (
             <div className="rd-contact-done" role="status">
               <p className="rd-eyebrow">Almost there</p>
               <h2>
-                Your email app should be open<span className="rd-period rd-period-accent">.</span>
+                Your draft is ready<span className="rd-period rd-period-accent">.</span>
               </h2>
               <p>
-                Your message is waiting there, ready to send. If nothing opened, write to me directly at{" "}
+                It should be open in your email app now; press send there. If nothing opened, write to me directly at{" "}
                 <a href={`mailto:${EMAIL}`}>{EMAIL}</a>.
               </p>
               <button type="button" className="rd-text-link" onClick={() => setOpened(false)}>
@@ -118,15 +106,59 @@ export default function ContactPage() {
               />
               <div className="rd-form-submit">
                 <button type="submit" className="rd-contact">
-                  Send message
+                  Open email draft
                 </button>
-                <p>This opens your email app with the message ready to send.</p>
+                <p>
+                  Opens a draft in your email app, ready to send. Using webmail instead?{" "}
+                  <CopyEmail />
+                </p>
               </div>
             </form>
           )}
         </div>
+
+        <aside className="rd-contact-more" aria-label="Elsewhere">
+          <p className="rd-eyebrow">Elsewhere</p>
+          <ul className="rd-contact-links">
+            {ELSEWHERE.map((link) => (
+              <li key={link.label}>
+                <a href={link.href} target="_blank" rel="noopener noreferrer">
+                  {link.label}
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <p className="rd-eyebrow rd-contact-label">Based in</p>
+          <p className="rd-contact-place">Peoria, Illinois · Working everywhere</p>
+        </aside>
       </div>
     </div>
+  );
+}
+
+/** Copies the address for visitors whose email lives in a browser tab, not an app. */
+function CopyEmail() {
+  const [copied, setCopied] = useState(false);
+  return (
+    <button
+      type="button"
+      className="rd-copy-email"
+      onClick={() => {
+        navigator.clipboard
+          ?.writeText(EMAIL)
+          .then(() => {
+            setCopied(true);
+            window.setTimeout(() => setCopied(false), 2500);
+          })
+          .catch(() => {});
+      }}
+    >
+      {copied ? "Address copied" : "Copy my address"}
+      <span className="rd-sr-only" role="status">
+        {copied ? `${EMAIL} copied to the clipboard` : ""}
+      </span>
+    </button>
   );
 }
 

@@ -1539,9 +1539,33 @@
 .rd-contact-grid {
   display: grid;
   grid-template-columns: 1fr 1.25fr;
-  gap: 8%;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "direct form"
+    "more form";
+  gap: 44px 8%;
   border-top: 1px solid var(--line);
   padding-block: 40px 96px;
+}
+.rd-contact-direct {
+  grid-area: direct;
+}
+.rd-contact-more {
+  grid-area: more;
+}
+.rd-contact-form-wrap {
+  grid-area: form;
+}
+.rd-copy-email {
+  background: none;
+  border: 0;
+  border-bottom: 1px solid currentColor;
+  padding: 0;
+  color: var(--ink);
+  font-size: inherit;
+}
+.rd-copy-email:hover {
+  color: var(--accent);
 }
 .rd-contact-email {
   display: inline-block;
@@ -1719,9 +1743,15 @@
   .rd-study-block {
     padding-top: 72px;
   }
+  /* Phones and tablets: email, then the form, then links and location. */
   .rd-contact-grid {
     grid-template-columns: 1fr;
-    gap: 56px;
+    grid-template-rows: none;
+    grid-template-areas:
+      "direct"
+      "form"
+      "more";
+    gap: 48px;
   }
 }
 @media (max-width: 600px) {

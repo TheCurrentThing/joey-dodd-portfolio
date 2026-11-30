@@ -11,6 +11,7 @@ import {
   type SelectedWork,
   type Discipline,
 } from "../components/redesign/work";
+import { workDisciplines } from "../components/redesign/portfolio";
 import "../components/redesign/redesign.css";
 
 function WorkCard({
@@ -170,7 +171,7 @@ export default function HomePage() {
     return () => preference.removeEventListener("change", reset);
   }, []);
   const visible = selectedWork.filter(
-    (work) => active === "All" || work.discipline === active,
+    (work) => active === "All" || workDisciplines(work).includes(active),
   );
   const additional = published.filter(
     (project) =>

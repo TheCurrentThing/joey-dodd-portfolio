@@ -3,9 +3,10 @@ import { Link, useParams } from "react-router-dom";
 import CaseStudyView from "../components/CaseStudyView";
 import Lightbox, { type LightboxItem } from "../components/redesign/Lightbox";
 import ProjectPager from "../components/redesign/ProjectPager";
-import { curatedWork, disciplineOf } from "../components/redesign/portfolio";
+import { curatedWork, disciplineOf, disciplinesOf } from "../components/redesign/portfolio";
 import { projectService } from "../lib/database";
 import { isVideoUrl } from "../lib/media";
+import { usePageTitle } from "../lib/usePageTitle";
 import type { ProjectImage, ProjectWithImages } from "../types/project";
 import "../components/redesign/redesign.css";
 
@@ -54,6 +55,7 @@ export default function ProjectDetailPage() {
   }, [slug]);
 
   const close = useCallback(() => setViewing(null), []);
+  usePageTitle(status === "missing" ? "Project not found" : status === "ready" && project ? project.title : null);
 
   if (status === "loading") {
     return (
@@ -115,8 +117,8 @@ export default function ProjectDetailPage() {
           {project.description && <p className="rd-detail-description">{project.description}</p>}
           <dl className="rd-meta">
             <div>
-              <dt>Discipline</dt>
-              <dd>{disciplineOf(project)}</dd>
+              <dt>{disciplinesOf(project).length > 1 ? "Disciplines" : "Discipline"}</dt>
+              <dd>{disciplinesOf(project).join(", ")}</dd>
             </div>
             <div>
               <dt>Images</dt>
