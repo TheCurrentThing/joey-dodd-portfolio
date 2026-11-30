@@ -272,5 +272,49 @@
       ],
       "outcome": "Live at armor-bearerpodcast.com and handed off so the teacher can run it from the admin. The site moved from a prototype backend to Supabase and Cloudflare without changing the screens built on it."
     }
+  },
+  {
+    "title": "The Last Readers",
+    "slug": "the-last-readers",
+    "category": "Product Design / UX/UI",
+    "description": "An interactive graphic novel that teaches close reading in Amplify Reading 6–8.",
+    "thumbnail_url": "/case-studies/the-last-readers/cover.jpg",
+    "case_study": {
+      "role": "Illustrator, with UX contributions (art direction: Chris Kalb)",
+      "timeline": "2019",
+      "platform": "Digital reading program (Amplify Education)",
+      "tools": ["Illustration", "Sequential art", "UX"],
+      "live_url": "https://amplify.com/programs/amplify-reading-6-8/details/",
+      "summary": "The Last Readers is the interactive graphic novel at the heart of Amplify Reading 6–8, a digital program that teaches middle schoolers to question everything they read. I illustrated the three-book series and helped build the experience around it.",
+      "problem": "Close reading is hard to make compelling for 6th to 8th graders, and most reading supplements teach it through assessment questions and feedback alone.\n\nAmplify's answer was a story: a dystopian future run by Machines, where people are told what to read and what to think. Students are recruited into the rebellion, and understanding every article, billboard, speech and poem in the story becomes essential to the plot.",
+      "process": [
+        {
+          "heading": "A world worth reading for",
+          "body": "The art had to make a world where reading is dangerous feel real: the cool, hushed scenes of the readers in hiding against the red, mechanical spaces of the Machines. Each chapter opens and closes on illustrated pages that carry the story forward."
+        },
+        {
+          "heading": "Story and lesson as one experience",
+          "body": "Each mission moves through three steps: interactive instruction with digital manipulatives, guided close reading of a complex text, then a creative task where students make new content that solves a problem in the story. The illustrated story frames every step."
+        },
+        {
+          "heading": "Built for independent work",
+          "body": "Students work through the chapters on their own, in order, about an hour each, while teachers use the time for small groups. The experience had to keep a middle schooler oriented and motivated without a teacher at their shoulder."
+        },
+        {
+          "heading": "Three books, one visual language",
+          "body": "Across three books, with art direction by Chris Kalb, the series keeps a consistent cast and palette so students recognize characters and places from chapter to chapter."
+        }
+      ],
+      "screens": [
+        { "image_url": "/case-studies/the-last-readers/06-ch21-intro-2.jpg", "caption": "Chapter 21 intro.", "device": "print" },
+        { "image_url": "/case-studies/the-last-readers/01-ch19-outro-1.jpg", "caption": "Chapter 19 outro, page 1: the readers on the move.", "device": "print" },
+        { "image_url": "/case-studies/the-last-readers/02-ch19-outro-2.jpg", "caption": "Chapter 19 outro, page 2.", "device": "print" },
+        { "image_url": "/case-studies/the-last-readers/03-ch20-intro-1.jpg", "caption": "Chapter 20 intro: inside the Machines' world.", "device": "print" },
+        { "image_url": "/case-studies/the-last-readers/04-ch20-intro-2.jpg", "caption": "Chapter 20 intro, page 2.", "device": "print" },
+        { "image_url": "/case-studies/the-last-readers/05-ch21-intro-1.jpg", "caption": "Chapter 21 intro, page 1.", "device": "print" },
+        { "image_url": "/case-studies/the-last-readers/07-ch21-outro-1.jpg", "caption": "Chapter 21 outro.", "device": "print" }
+      ],
+      "outcome": "The Last Readers ships as the core of Amplify Reading 6–8, used in classrooms to reinforce close reading, prepare for text-dependent test questions, and for homework, intervention and summer programs. It runs at Core and Extra Support levels, the latter adapted for students reading below grade level or learning English."
+    }
   }
 ]

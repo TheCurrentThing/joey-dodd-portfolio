@@ -97,12 +97,15 @@ export function DeviceFrame({
   );
 }
 
-/** Groups consecutive phone screens into rows; other devices get a row each. */
+/** Rows of screens: up to three phones, or two print pages (a spread), side by side. */
+const PER_ROW: Partial<Record<CaseStudyScreen["device"], number>> = { phone: 3, print: 2 };
+
 function groupScreens(screens: CaseStudyScreen[]) {
   const rows: CaseStudyScreen[][] = [];
   for (const screen of screens) {
     const last = rows[rows.length - 1];
-    if (screen.device === "phone" && last && last[0].device === "phone" && last.length < 3) {
+    const max = PER_ROW[screen.device] ?? 1;
+    if (max > 1 && last && last[0].device === screen.device && last.length < max) {
       last.push(screen);
     } else {
       rows.push([screen]);
@@ -248,7 +251,7 @@ export default function CaseStudyView({
             <h2 className="cs-animate mb-10 font-serif text-h3 text-foreground">Key screens</h2>
             <div className="space-y-16 md:space-y-24">
               {screenRows.map((row, rowIndex) =>
-                row[0].device === "phone" ? (
+                row[0].device === "phone" || row.length > 1 ? (
                   <div
                     key={rowIndex}
                     className={`cs-animate grid grid-cols-1 gap-10 ${
@@ -259,7 +262,11 @@ export default function CaseStudyView({
                       <figure key={index}>
                         <DeviceFrame screen={screen} onOpen={setLightboxSrc} />
                         {screen.caption && (
-                          <figcaption className="mx-auto mt-4 max-w-[300px] font-sans text-body text-neutral-400">
+                          <figcaption
+                            className={`mx-auto mt-4 font-sans text-body text-neutral-400 ${
+                              screen.device === "phone" ? "max-w-[300px]" : "max-w-[520px]"
+                            }`}
+                          >
                             {screen.caption}
                           </figcaption>
                         )}
