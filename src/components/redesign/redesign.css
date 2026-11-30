@@ -958,6 +958,6 @@
   background: var(--ink);
   overflow: hidden;
   text-indent: -9999px;
-  vertical-align: .015em;
+  vertical-align: baseline;
 }
 .redesign .rd-period-accent { background: var(--accent); }
