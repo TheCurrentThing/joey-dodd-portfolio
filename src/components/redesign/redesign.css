@@ -961,3 +961,5 @@
   vertical-align: baseline;
 }
 .redesign .rd-period-accent { background: var(--accent); }
+/* After "r" the arm leaves open space at the baseline; tuck the dot under it so the gap matches "t." and "k.". */
+.redesign .rd-period-tuck { margin-left: -.035em; }

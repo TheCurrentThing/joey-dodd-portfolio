@@ -208,9 +208,9 @@ export default function HomePage() {
             <h1 id="hero-heading">
               Artist<span className="rd-period">.</span>
               <br />
-              Designer<span className="rd-period">.</span>
+              Designer<span className="rd-period rd-period-tuck">.</span>
               <br />
-              Builder<span className="rd-period rd-period-accent">.</span>
+              Builder<span className="rd-period rd-period-accent rd-period-tuck">.</span>
             </h1>
             <p className="rd-intro">Imagination, made tangible.</p>
             <p className="rd-hero-description">
