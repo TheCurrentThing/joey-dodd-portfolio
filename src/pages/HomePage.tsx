@@ -206,11 +206,11 @@ export default function HomePage() {
         <div className="rd-hero-layout">
           <div className="rd-hero-copy">
             <h1 id="hero-heading">
-              Artist.
+              Artist<span className="rd-period">.</span>
               <br />
-              Designer.
+              Designer<span className="rd-period">.</span>
               <br />
-              Builder<span>.</span>
+              Builder<span className="rd-period rd-period-accent">.</span>
             </h1>
             <p className="rd-intro">Imagination, made tangible.</p>
             <p className="rd-hero-description">
@@ -237,12 +237,12 @@ export default function HomePage() {
             </figure>
             <figure className="rd-hero-inset">
               <img
-                src="/case-studies/the-last-readers/cover.jpg"
-                alt="The Last Readers graphic novel artwork for Amplify"
-                width="960"
-                height="1200"
+                src="/redesign/we-are-not-afraid.jpg"
+                alt="We Are Not Afraid: Joey Dodd’s ink drawing of an armored angel stepping on a serpent, designed for Church 2:14"
+                width="1841"
+                height="2157"
               />
-              <figcaption>Stories. Systems. Worlds.</figcaption>
+              <figcaption>We Are Not Afraid<br />Illustration for Church 2:14</figcaption>
             </figure>
           </div>
         </div>
@@ -292,7 +292,7 @@ export default function HomePage() {
               Different mediums. One creative thread.
             </p>
             <h2 id="work-heading">
-              Selected work<span>.</span>
+              Selected work<span className="rd-period rd-period-accent">.</span>
             </h2>
           </div>
           <Link className="rd-text-link" to="/portfolio">
@@ -369,7 +369,7 @@ export default function HomePage() {
           <h2 id="about-heading">
             Curiosity is
             <br />
-            my constant<span>.</span>
+            my constant<span className="rd-period rd-period-accent">.</span>
           </h2>
           <div>
             <p>

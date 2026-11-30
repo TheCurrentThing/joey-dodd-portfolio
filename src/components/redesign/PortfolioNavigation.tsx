@@ -45,7 +45,7 @@ export default function PortfolioNavigation() {
       </a>
       <nav className="rd-nav rd-shell" aria-label="Main navigation">
         <Link className="rd-wordmark" to="/" aria-label="Joey Dodd — Home">
-          JD<span>.</span>
+          JD<span className="rd-period rd-period-accent">.</span>
         </Link>
         <span className="rd-nav-name">
           Joey Dodd

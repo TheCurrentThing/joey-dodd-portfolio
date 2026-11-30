@@ -946,3 +946,17 @@
   text-align: right;
 }
 .rd-hero-inset { bottom: 90px; }
+
+/* Draw display punctuation as true circles, independent of font glyph shape. */
+.redesign .rd-period {
+  display: inline-block;
+  width: .13em;
+  height: .13em;
+  margin-left: .035em;
+  border-radius: 50%;
+  background: var(--ink);
+  overflow: hidden;
+  text-indent: -9999px;
+  vertical-align: .015em;
+}
+.redesign .rd-period-accent { background: var(--accent); }

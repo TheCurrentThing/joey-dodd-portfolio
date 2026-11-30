@@ -48,3 +48,9 @@ Hasbro, Amplify and Loot Crate are grouped as client collaborations supported by
 ## Review boundary
 
 Stop here for homepage design review. Do not expand the rest of the site, change content models, merge or deploy production without a new instruction.
+
+## Homepage refinement — round punctuation and angel artwork
+
+Replaced the Last Readers hero inset with the full original We Are Not Afraid drawing, verified visually as the angel stepping on a serpent. Source: existing published Supabase project `we-are-not-afraid`, description credits the design to Church 2:14. Original downloaded unchanged from https://shzelywahposneqmaloi.supabase.co/storage/v1/object/public/portfolio-images/heroes/1775090391085-WeAreNotAfraid.jpg to static/redesign/we-are-not-afraid.jpg. No database edits. Last Readers remains in the selected project grid.
+
+Display periods now use circular CSS shapes, preserving literal punctuation for assistive technology. The paper/ink/vermilion editorial palette is retained.
