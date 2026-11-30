@@ -3,6 +3,7 @@ import { Link, useNavigate, useParams } from "react-router-dom";
 import { gsap } from "gsap";
 import { ArrowLeft, ArrowSquareOut } from "@phosphor-icons/react";
 import MediaLightbox from "../components/MediaLightbox";
+import CaseStudyView from "../components/CaseStudyView";
 import { projectService } from "../lib/database";
 import { isVideoUrl } from "../lib/media";
 import { useState } from "react";
@@ -154,6 +155,10 @@ export default function ProjectDetailPage() {
         </button>
       </div>
     );
+  }
+
+  if (project.case_study) {
+    return <CaseStudyView project={project} caseStudy={project.case_study} />;
   }
 
   const processImages = project.images.filter(isProcessShot);

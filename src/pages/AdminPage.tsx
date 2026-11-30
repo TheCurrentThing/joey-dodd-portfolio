@@ -18,11 +18,13 @@ import { useAuth } from "../hooks/useAuth";
 import { projectImageService, projectService } from "../lib/database";
 import { isVideoUrl, uniqueMediaUrls } from "../lib/media";
 import { getPublicUrl, listImages, uploadImage } from "../lib/storage";
-import type { ProjectWithImages } from "../types/project";
+import { EMPTY_CASE_STUDY, type CaseStudy, type ProjectWithImages } from "../types/project";
 import AdminPortalNav from "../components/admin/AdminPortalNav";
+import CaseStudyEditor from "../components/admin/CaseStudyEditor";
 
-const BROWSE_FOLDERS = ["projects", "thumbnails", "heroes", "gallery"];
+const BROWSE_FOLDERS = ["projects", "thumbnails", "heroes", "gallery", "case-studies"];
 const CATEGORIES = [
+  "Product Design / UX/UI",
   "Character Design",
   "Illustration",
   "Concept Art",
@@ -58,6 +60,8 @@ type ProjectFormState = {
   featured: boolean;
   published: boolean;
   sortOrder: number;
+  hasCaseStudy: boolean;
+  caseStudy: CaseStudy;
 };
 
 type MediaUploadItem = {
@@ -85,7 +89,25 @@ function getInitialForm(project?: ProjectWithImages): ProjectFormState {
     featured: project?.featured ?? false,
     published: project?.published ?? true,
     sortOrder: project?.sort_order ?? 0,
+    hasCaseStudy: Boolean(project?.case_study),
+    caseStudy: { ...EMPTY_CASE_STUDY, ...(project?.case_study ?? {}) },
   };
+}
+
+/**
+ * The case_study column only exists after supabase/case_studies.sql has run, so it is
+ * sent only when a case study is on, or was on before (to clear it).
+ */
+function caseStudyPayload(form: ProjectFormState, project?: ProjectWithImages) {
+  if (form.hasCaseStudy) {
+    return {
+      case_study: {
+        ...form.caseStudy,
+        tools: form.caseStudy.tools.map((tool) => tool.trim()).filter(Boolean),
+      },
+    };
+  }
+  return project?.case_study ? { case_study: null } : {};
 }
 
 function StorageBrowser({
@@ -675,6 +697,7 @@ function ProjectForm({
         featured: form.featured,
         published: form.published,
         sort_order: form.sortOrder,
+        ...caseStudyPayload(form),
       });
 
       if (error || !data) {
@@ -724,6 +747,7 @@ function ProjectForm({
       featured: form.featured,
       published: form.published,
       sort_order: form.sortOrder,
+      ...caseStudyPayload(form, project),
     });
 
     if (error) {
@@ -895,7 +919,27 @@ function ProjectForm({
           />
           <span className="text-sm text-neutral-200">Published</span>
         </label>
+
+        <label className="flex cursor-pointer items-center gap-3 select-none">
+          <input
+            type="checkbox"
+            checked={form.hasCaseStudy}
+            onChange={(event) =>
+              setForm((current) => ({ ...current, hasCaseStudy: event.target.checked }))
+            }
+            className="h-4 w-4 rounded border-neutral-600 bg-neutral-800 text-amber-500 focus:ring-amber-500"
+          />
+          <span className="text-sm text-neutral-200">Case study page</span>
+        </label>
       </div>
+
+      {form.hasCaseStudy && (
+        <CaseStudyEditor
+          value={form.caseStudy}
+          onChange={(caseStudy) => setForm((current) => ({ ...current, caseStudy }))}
+          onError={onError}
+        />
+      )}
 
       <div className="flex justify-end gap-3 pt-2">
         <button

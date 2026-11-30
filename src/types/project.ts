@@ -9,6 +9,50 @@ export type Project = {
   published: boolean;
   sort_order: number;
   created_at: string;
+  case_study?: CaseStudy | null;
+};
+
+/** One screen in a case study. `device` picks the frame it is shown in. */
+export type CaseStudyScreen = {
+  image_url: string;
+  caption: string;
+  device: "desktop" | "phone" | "tablet" | "print";
+};
+
+/** A titled block of the story (a process step, a decision...). */
+export type CaseStudySection = {
+  heading: string;
+  body: string;
+};
+
+/**
+ * Product design case study, stored in projects.case_study (jsonb).
+ * A project with a case study renders as a case study page instead of a gallery.
+ */
+export type CaseStudy = {
+  role: string;
+  timeline: string;
+  platform: string;
+  tools: string[];
+  live_url: string;
+  summary: string;
+  problem: string;
+  process: CaseStudySection[];
+  screens: CaseStudyScreen[];
+  outcome: string;
+};
+
+export const EMPTY_CASE_STUDY: CaseStudy = {
+  role: "",
+  timeline: "",
+  platform: "",
+  tools: [],
+  live_url: "",
+  summary: "",
+  problem: "",
+  process: [],
+  screens: [],
+  outcome: "",
 };
 
 export type ProjectImage = {

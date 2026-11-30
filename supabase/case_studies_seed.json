@@ -1,0 +1,276 @@
+[
+  {
+    "title": "Piko",
+    "slug": "piko",
+    "category": "Product Design / UX/UI",
+    "description": "A private, mobile-first homework planner for one student and their parent.",
+    "thumbnail_url": "/case-studies/piko/cover.jpg",
+    "case_study": {
+      "role": "Product designer & developer",
+      "timeline": "Oct 2026",
+      "platform": "Mobile-first web app",
+      "tools": ["Next.js", "React", "Tailwind", "Vitest"],
+      "live_url": "",
+      "summary": "A private homework planner that gives a student and their parent separate dashboards over the same school week, so a family sees what's due before it turns into a missing grade.",
+      "problem": "Keeping up with school meant piecing together Google Classroom, TeacherEase and conversations with teachers, and finding out too late to fix things.\n\nPiko answers three questions: what to do today, what's coming up, and where help is needed. It sits beside the school's systems rather than replacing them, and it asks teachers to enter nothing new.",
+      "process": [
+        {
+          "heading": "Two people, two dashboards",
+          "body": "Student and parent sign in separately and see different products. The student gets a personal mission board with a \"Need a Hand?\" button, built to grow their own habits. The parent gets a view of when to step in, before a grade drops."
+        },
+        {
+          "heading": "Three statuses that never overwrite each other",
+          "body": "Every assignment tracks what Classroom says, the student's own progress, and any open help request, as separate facts. Marking something done never submits it, and nothing is called \"missing\" just because a date passed. Unknown is a valid state."
+        },
+        {
+          "heading": "A priority order you can test",
+          "body": "What shows first follows an eight-step priority order written down as rules and covered by unit tests, so the list a student sees in the morning is predictable."
+        },
+        {
+          "heading": "An approved-parts design system",
+          "body": "Two Home screens were designed and approved first. Every later screen may only reuse parts from them (Figtree type, navy and indigo tokens, the same cards and status chips), which kept eleven screens and two roles consistent."
+        }
+      ],
+      "screens": [
+        { "image_url": "/case-studies/piko/desktop-03-student-today.jpg", "caption": "Student home on desktop: today's missions, the week at a glance, and progress toward today's goal.", "device": "desktop" },
+        { "image_url": "/case-studies/piko/phone-01-sign-in.jpg", "caption": "Sign in as a student or a parent. Each has their own account.", "device": "phone" },
+        { "image_url": "/case-studies/piko/phone-02-family-setup.jpg", "caption": "Family setup: the parent creates the family and shares a one-time code.", "device": "phone" },
+        { "image_url": "/case-studies/piko/phone-03-student-today.jpg", "caption": "Student home: due today, upcoming, completed and needs attention, then today's missions.", "device": "phone" },
+        { "image_url": "/case-studies/piko/phone-04-student-planner.jpg", "caption": "Weekly planner, grouped by what's overdue or blocked first.", "device": "phone" },
+        { "image_url": "/case-studies/piko/phone-06-student-assignment.jpg", "caption": "An assignment keeps Classroom's status, the student's progress and help separate.", "device": "phone" },
+        { "image_url": "/case-studies/piko/phone-05-student-classes.jpg", "caption": "Classes, each with open work, help requests and what's next.", "device": "phone" },
+        { "image_url": "/case-studies/piko/desktop-07-parent-overview.jpg", "caption": "Parent overview: the student's week and the help requests waiting on a reply.", "device": "desktop" },
+        { "image_url": "/case-studies/piko/phone-07-parent-overview.jpg", "caption": "Parent overview on a phone.", "device": "phone" },
+        { "image_url": "/case-studies/piko/phone-08-parent-assignments.jpg", "caption": "Every assignment, filterable by class and source.", "device": "phone" },
+        { "image_url": "/case-studies/piko/phone-09-parent-help.jpg", "caption": "Help requests: the student says what's wrong, the parent acknowledges, notes and resolves.", "device": "phone" }
+      ],
+      "outcome": "Milestone 1, the full app shell and demo on sample data, is complete, with a pitch to the school board prepared. Accounts and family pairing (M2) are on hold until the superintendent approves development, and a read-only Google Classroom sync comes after.\n\nThe pilot plan measures on-time work, missing work and parent responsiveness against the same students' previous semester."
+    }
+  },
+  {
+    "title": "Zera Ledger",
+    "slug": "zera-ledger",
+    "category": "Product Design / UX/UI",
+    "description": "A budgeting companion for the Zera app that turns lumpy income into a steady weekly paycheck.",
+    "thumbnail_url": "/case-studies/zera-ledger/cover.jpg",
+    "case_study": {
+      "role": "Product designer",
+      "timeline": "Aug 2026",
+      "platform": "Mobile app (interactive prototype)",
+      "tools": ["HTML", "CSS", "JavaScript", "Zera design system"],
+      "live_url": "",
+      "summary": "A standalone companion to Zera that turns the money people already earn, in lumps, into a steady paycheck, with a forecast, a runway and a plan for every dollar.",
+      "problem": "When income arrives in lumps, a good week and a bad week feel the same until rent is due. Typical budgeting apps look backwards at spending; people with irregular work need to see forward: what's likely to come in, how long they could last, and what to do when a week comes up short.",
+      "process": [
+        {
+          "heading": "Pay yourself a steady wage",
+          "body": "The core idea is a weekly paycheck set with a slider. On slow weeks a reserve tops it up automatically \"so your paycheck doesn't flinch,\" and the Plan screen shows where each dollar goes: take-home pay, taxes, reserve, surplus."
+        },
+        {
+          "heading": "Forecast with honest confidence",
+          "body": "The income forecast separates regulars (solid bars, money you can count on) from booked and likely work. A Runway card answers \"if work stopped today\" in weeks. A forecast-strength meter rises as more accounts are connected."
+        },
+        {
+          "heading": "Problems arrive with solutions",
+          "body": "A shortfall alert (\"about $110 short\" the week rent is due) opens Cover the gap. It first points out that a pending booking would cover it on its own, and drafts the message to that client. Only then does it offer moving money from the reserve or a smaller paycheck. No fees, no borrowing."
+        },
+        {
+          "heading": "Trust is designed in",
+          "body": "Bank connections are read-only, always: Zera can never move, hold or spend the money. Taxes are skimmed from every job, but payment is handed off to IRS Direct Pay, and estimates are labeled as estimates, not tax advice."
+        }
+      ],
+      "screens": [
+        { "image_url": "/case-studies/zera-ledger/04-home-forecast.jpg", "caption": "Home: balance, the week's alert, runway and the income forecast.", "device": "phone" },
+        { "image_url": "/case-studies/zera-ledger/01-onboarding-basics.jpg", "caption": "Onboarding, step one: the basics.", "device": "phone" },
+        { "image_url": "/case-studies/zera-ledger/02-onboarding-connect.jpg", "caption": "Connect your money. Read-only, and forecast strength shows why it helps.", "device": "phone" },
+        { "image_url": "/case-studies/zera-ledger/03-onboarding-step3.jpg", "caption": "Pay yourself: pick a weekly wage the forecast says is sustainable.", "device": "phone" },
+        { "image_url": "/case-studies/zera-ledger/05-cover-the-gap.jpg", "caption": "Cover the gap: first, you might not need to do anything.", "device": "phone" },
+        { "image_url": "/case-studies/zera-ledger/06-activity-ledger.jpg", "caption": "Activity ledger, with matched payments and money set aside per job.", "device": "phone" },
+        { "image_url": "/case-studies/zera-ledger/07-plan-smoothing.jpg", "caption": "Plan: where each dollar goes, set-asides and goals.", "device": "phone" },
+        { "image_url": "/case-studies/zera-ledger/08-paycheck-setup.jpg", "caption": "Your paycheck against what actually comes in each week.", "device": "phone" },
+        { "image_url": "/case-studies/zera-ledger/09-taxes.jpg", "caption": "Taxes: set aside from every job, with the quarterly schedule.", "device": "phone" },
+        { "image_url": "/case-studies/zera-ledger/10-you-accounts.jpg", "caption": "You: connected accounts and the read-only promise.", "device": "phone" }
+      ],
+      "outcome": "A working, fully linked prototype in Zera's design system: seven core screens plus onboarding, where moving the paycheck slider, resolving the alert or connecting an account recomputes everything live. It's a prototype on demo data, built to test the concept."
+    }
+  },
+  {
+    "title": "The Wildwood Society",
+    "slug": "divine-root-loyalty",
+    "category": "Product Design / UX/UI",
+    "description": "A storybook loyalty app for The Divine Root, a kava bar in Delray Beach, FL.",
+    "thumbnail_url": "/case-studies/divine-root-loyalty/cover.jpg",
+    "case_study": {
+      "role": "Product designer & developer",
+      "timeline": "Aug 2026",
+      "platform": "Progressive web app",
+      "tools": ["HTML", "CSS", "JavaScript", "Service worker", "Cloudflare Pages"],
+      "live_url": "",
+      "summary": "A loyalty program for a kava bar, designed as a society to belong to rather than a punch card: patrons scan a QR code in the shop and the app is on their home screen.",
+      "problem": "A neighborhood kava bar wanted regulars to feel like members, without an App Store gatekeeper or yearly fees, and without handing its customer list to a payment provider. Rewards had to be simple to understand at the counter and affordable for the shop.",
+      "process": [
+        {
+          "heading": "A PWA, because the QR code is the front door",
+          "body": "No App Store review or yearly fee: patrons scan a code in the shop and add it to their home screen. A network-first service worker means everyone online always gets the latest version."
+        },
+        {
+          "heading": "A promise you can say out loud",
+          "body": "Members earn 5 Roots per $1, credited at checkout. Rewards are priced so the promise is simple: buy 10, your next drink is on us. A per-transaction cap stops one big group tab from unlocking the top reward."
+        },
+        {
+          "heading": "Ranks that reward showing up",
+          "body": "A six-step ladder, from Sproutling to Rootwarden, moves on visits, not spend. The upper ranks are earned by hosting an event or by invitation, so status means being part of the place."
+        },
+        {
+          "heading": "A world, not a points screen",
+          "body": "The shop's forest-folk illustration style runs through every screen: the member card, the menu, gatherings, seasonal quests, a journal and a merch market. \"Clover handles money; we handle membership,\" so the shop owns its member data."
+        }
+      ],
+      "screens": [
+        { "image_url": "/case-studies/divine-root-loyalty/02-home.jpg", "caption": "Home: tonight's keeper, your rank, Roots and gatherings.", "device": "phone" },
+        { "image_url": "/case-studies/divine-root-loyalty/01-splash.jpg", "caption": "The welcome screen sets the tone before the first tap.", "device": "phone" },
+        { "image_url": "/case-studies/divine-root-loyalty/03-card.jpg", "caption": "Member card: show the QR at the counter to check in and earn.", "device": "phone" },
+        { "image_url": "/case-studies/divine-root-loyalty/03-rewards.jpg", "caption": "Rewards, priced so \"buy 10, the next is on us\" holds.", "device": "phone" },
+        { "image_url": "/case-studies/divine-root-loyalty/03-society.jpg", "caption": "The society's ranks, earned by visits, hosting and invitation.", "device": "phone" },
+        { "image_url": "/case-studies/divine-root-loyalty/03-menu.jpg", "caption": "The menu, searchable, with the Roots each drink earns.", "device": "phone" },
+        { "image_url": "/case-studies/divine-root-loyalty/03-mission.jpg", "caption": "A seasonal quest: three rites for a seal and bonus Roots.", "device": "phone" },
+        { "image_url": "/case-studies/divine-root-loyalty/03-gather.jpg", "caption": "Gatherings, with one-tap RSVP.", "device": "phone" },
+        { "image_url": "/case-studies/divine-root-loyalty/03-market.jpg", "caption": "The Market of Lost Things: the shop's merch inside the app.", "device": "phone" },
+        { "image_url": "/case-studies/divine-root-loyalty/03-profile.jpg", "caption": "Profile: stats, the field journal and badges.", "device": "phone" }
+      ],
+      "outcome": "The front end is built and deployed as an installable prototype on demo data. A five-phase plan covers the real backend: an append-only points ledger with row-level security, an admin console, and Clover checkout integration."
+    }
+  },
+  {
+    "title": "The Guitar Chord Progression Handbook",
+    "slug": "guitar-chord-handbook",
+    "category": "Product Design / UX/UI",
+    "description": "A printed handbook and a mobile-first app: enter a song, change the key, see the chords, play.",
+    "thumbnail_url": "/case-studies/guitar-chord-handbook/cover.jpg",
+    "case_study": {
+      "role": "Designer & developer",
+      "timeline": "Nov 2026",
+      "platform": "PDF handbook + mobile-first PWA",
+      "tools": ["React", "TypeScript", "Vite", "Vitest", "Python (ReportLab)"],
+      "live_url": "",
+      "summary": "A chord progression handbook, first as a designed PDF and then as a phone app built for rehearsal and the stage: enter a song, change the key, see the chords, play.",
+      "problem": "Guitarists prepare at home and perform on a stand, often with a foot pedal and no free hand. Charts in the wrong key, tiny type and screens that go to sleep mid-song all break the moment. The app had to be just as right about music theory as the printed book.",
+      "process": [
+        {
+          "heading": "Preparation and performance are separate",
+          "body": "Songs, setlists and transposing happen in normal screens. Stage Mode is its own dark screen where the current chord dominates, the next two wait beside it, and pedal keys page through."
+        },
+        {
+          "heading": "Honest about the device",
+          "body": "Stage Mode keeps the screen awake and says plainly whether that's working. The practice metronome doesn't drift. The app says it doesn't listen: no microphone."
+        },
+        {
+          "heading": "Readable at arm's length",
+          "body": "Chord-over-lyrics charts wrap instead of shrinking, with a 15 px and 20 px type floor. An automated layout check renders 17 screens at 320, 375, 390 and 430 px wide."
+        },
+        {
+          "heading": "Theory you can trust",
+          "body": "Music theory never lives in UI components. Every chord shape the app shows passes a voicing check; all 216 progressions and every chord type (12 roots Ã— 27 qualities) are covered by tests. Changing a voicing is scoped to a chord, an entry, a song or everywhere, with preview and undo."
+        }
+      ],
+      "screens": [
+        { "image_url": "/case-studies/guitar-chord-handbook/03-stage-mode.jpg", "caption": "Stage Mode: the current chord dominates, the next two wait beside it.", "device": "phone" },
+        { "image_url": "/case-studies/guitar-chord-handbook/01-home.jpg", "caption": "Home: transpose first, then pick up where you left off.", "device": "phone" },
+        { "image_url": "/case-studies/guitar-chord-handbook/02-song-chart.jpg", "caption": "A song chart with the chords used and capo options.", "device": "phone" },
+        { "image_url": "/case-studies/guitar-chord-handbook/04-transpose.jpg", "caption": "Transpose: type the chords, pick a new key, see how to play it.", "device": "phone" },
+        { "image_url": "/case-studies/guitar-chord-handbook/05-progressions.jpg", "caption": "216 progressions, filterable by key, formula, style and difficulty.", "device": "phone" },
+        { "image_url": "/case-studies/guitar-chord-handbook/06-progression-detail.jpg", "caption": "A progression in any key, with its chords in order.", "device": "phone" },
+        { "image_url": "/case-studies/guitar-chord-handbook/07-chord-library.jpg", "caption": "Chord library: recommended and beginner-friendly ways to play each chord.", "device": "phone" },
+        { "image_url": "/case-studies/guitar-chord-handbook/08-circle-of-fifths.jpg", "caption": "Learn: an interactive circle of fifths.", "device": "phone" },
+        { "image_url": "/case-studies/guitar-chord-handbook/09-practice.jpg", "caption": "Practice: a progression loop with a drift-free metronome.", "device": "phone" },
+        { "image_url": "/case-studies/guitar-chord-handbook/10-setlist.jpg", "caption": "Setlists keep each song's own key and capo.", "device": "phone" },
+        { "image_url": "/case-studies/guitar-chord-handbook/12-tablet-stage.jpg", "caption": "Stage Mode on a tablet on a music stand.", "device": "tablet" }
+      ],
+      "outcome": "The handbook PDF and the app's first full version (v0.1.0) are built, with 39 automated tests and a layout check across phone widths. Next is real-world testing: real devices, a rehearsal and a foot pedal, before it's called production-ready."
+    }
+  },
+  {
+    "title": "kosaka.us",
+    "slug": "kosaka-us",
+    "category": "Product Design / UX/UI",
+    "description": "The storefront and home of Kosaka, a kawaii lifestyle brand.",
+    "thumbnail_url": "/case-studies/kosaka-us/cover.jpg",
+    "case_study": {
+      "role": "Brand, product design & development",
+      "timeline": "Apr 2026",
+      "platform": "Responsive web",
+      "tools": ["React", "Vite", "Tailwind", "Supabase", "Vercel"],
+      "live_url": "https://kosaka.us",
+      "summary": "The website for Kosaka, a kawaii lifestyle brand made in tribute to Hatsue Kosaka: a world of characters first, and a shop second.",
+      "problem": "Kosaka is a cast of characters (Rainbow Squirrel, King Cat, Dexter, Pinky Foot, Love Robot, Bobo the Monkey) that lives across games, art and products. The site had to introduce that world, sell apparel and collectibles, and stay easy to update without touching code.",
+      "process": [
+        {
+          "heading": "World, Objects, Shop",
+          "body": "The navigation was cut down to three ideas. World opens on a full-bleed character slideshow, Objects presents collectibles, and Shop presents apparel, each as its own bold yellow-and-black section."
+        },
+        {
+          "heading": "Products as a scrolling shelf",
+          "body": "Collectibles and apparel sit in horizontal shelves with large product photography and a clear price, leading to a product page with sizes, color swatches and features."
+        },
+        {
+          "heading": "Editable without a developer",
+          "body": "An admin area (GitHub or email sign-in) adds, edits and removes products, with name, image, price, category and store link, stored in Supabase."
+        }
+      ],
+      "screens": [
+        { "image_url": "/case-studies/kosaka-us/01-home-world.jpg", "caption": "World: the cast, full bleed.", "device": "desktop" },
+        { "image_url": "/case-studies/kosaka-us/02-universe.jpg", "caption": "The slideshow moves through the world and its collections.", "device": "desktop" },
+        { "image_url": "/case-studies/kosaka-us/03-objects.jpg", "caption": "Objects: collectibles on a scrolling shelf.", "device": "desktop" },
+        { "image_url": "/case-studies/kosaka-us/04-shop.jpg", "caption": "Shop: individual apparel pieces.", "device": "desktop" },
+        { "image_url": "/case-studies/kosaka-us/05-product.jpg", "caption": "A product page.", "device": "desktop" },
+        { "image_url": "/case-studies/kosaka-us/06-phone-home.jpg", "caption": "World on a phone.", "device": "phone" },
+        { "image_url": "/case-studies/kosaka-us/07-phone-objects.jpg", "caption": "Collectibles, one card at a time.", "device": "phone" },
+        { "image_url": "/case-studies/kosaka-us/08-phone-product.jpg", "caption": "Product page on a phone.", "device": "phone" }
+      ],
+      "outcome": "Live at kosaka.us, with products managed from its own admin. The site is the front door to a wider Kosaka universe of games and characters."
+    }
+  },
+  {
+    "title": "The Armor Bearer Podcast",
+    "slug": "armor-bearer-podcast",
+    "category": "Product Design / UX/UI",
+    "description": "A website and content system for a Scripture teaching podcast.",
+    "thumbnail_url": "/case-studies/armor-bearer-podcast/cover.jpg",
+    "case_study": {
+      "role": "Designer & developer",
+      "timeline": "Jun 2026",
+      "platform": "Responsive web + admin CMS",
+      "tools": ["React", "Vite", "Tailwind", "Supabase", "Cloudflare", "Resend"],
+      "live_url": "https://armor-bearerpodcast.com",
+      "summary": "A quiet, bookish home for a Scripture teaching podcast, and an admin the teacher can run alone: episodes, study notes, topics, comments and a newsletter.",
+      "problem": "The podcast needed a place where each teaching can be listened to and read: audio with written notes and full transcripts. It had to be run day to day by the teacher, not a developer.",
+      "process": [
+        {
+          "heading": "Read and study, not just play",
+          "body": "The visual language is a study, not a feed: serif type, warm paper tones and generous space. Every teaching pairs audio with study notes and a full transcript for personal reflection and group study."
+        },
+        {
+          "heading": "Everything editable by the teacher",
+          "body": "The admin covers episodes, series, topics, guests, scripture, resources, the hero, the About section, the footer and a Donate button, plus a built-in How To guide. Content the teacher would otherwise have to ask for is all editable."
+        },
+        {
+          "heading": "A newsletter built in",
+          "body": "Subscribers sign up on the site, and the admin has its own composer: broadcasts are sent through a Cloudflare Worker and logged, with a compliant footer."
+        },
+        {
+          "heading": "Secure by default",
+          "body": "The admin gate in the interface is only a convenience. The real lock is the database's row-level security, with the admin role kept where users can't edit it. Audio files live in object storage, not the database."
+        }
+      ],
+      "screens": [
+        { "image_url": "/case-studies/armor-bearer-podcast/01-home-hero.jpg", "caption": "Home: the welcome and the latest study.", "device": "desktop" },
+        { "image_url": "/case-studies/armor-bearer-podcast/02-home-full.jpg", "caption": "The whole home page: recent studies, about, study notes and the newsletter.", "device": "desktop" },
+        { "image_url": "/case-studies/armor-bearer-podcast/03-episodes-archive.jpg", "caption": "The teaching archive: search by title, scripture, topic or series.", "device": "desktop" },
+        { "image_url": "/case-studies/armor-bearer-podcast/04-phone-home.jpg", "caption": "Home on a phone.", "device": "phone" },
+        { "image_url": "/case-studies/armor-bearer-podcast/05-phone-menu.jpg", "caption": "Navigation on a phone.", "device": "phone" },
+        { "image_url": "/case-studies/armor-bearer-podcast/06-phone-archive.jpg", "caption": "The archive on a phone.", "device": "phone" }
+      ],
+      "outcome": "Live at armor-bearerpodcast.com and handed off so the teacher can run it from the admin. The site moved from a prototype backend to Supabase and Cloudflare without changing the screens built on it."
+    }
+  }
+]
