@@ -15,7 +15,10 @@ const lines = [
   "begin;",
 ];
 seed.forEach((p, i) => {
-  const cs = `${q(JSON.stringify(p.case_study))}::jsonb`;
+  // dollar-quoted, so apostrophes and quotes in the copy need no escaping
+  const json = JSON.stringify(p.case_study);
+  if (json.includes("$cs$")) throw new Error(`${p.slug}: case study text contains $cs$`);
+  const cs = `$cs$${json}$cs$::jsonb`;
   lines.push(
     `update public.projects set title = ${q(p.title)}, description = ${q(p.description)}, category = ${q(p.category)}, thumbnail_url = ${q(p.thumbnail_url)}, case_study = ${cs} where slug = ${q(p.slug)};`,
     `insert into public.projects (title, slug, description, category, thumbnail_url, featured, published, sort_order, case_study)`,
