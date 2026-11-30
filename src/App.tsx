@@ -1,4 +1,5 @@
-import { BrowserRouter, Navigate, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Navigate, Routes, Route, useLocation } from "react-router-dom";
+import PortfolioNavigation from "./components/redesign/PortfolioNavigation";
 import { SCHOOL_ENABLED } from "./lib/features";
 import { AuthProvider } from "./hooks/useAuth";
 import { ProtectedRoute } from "./components/ProtectedRoute";
@@ -21,10 +22,11 @@ import NavBar from "./components/NavBar";
 import Footer from "./components/Footer";
 
 function AppContent() {
+  const isHomepage = useLocation().pathname === "/";
   return (
     <div className="min-h-screen bg-gray-900 text-white">
-      <NavBar />
-      <main>
+      {isHomepage ? <PortfolioNavigation /> : <NavBar />}
+      <main id="main-content">
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/portfolio" element={<PortfolioPage />} />
@@ -91,7 +93,7 @@ function AppContent() {
           />
         </Routes>
       </main>
-      <Footer />
+      {!isHomepage && <Footer />}
     </div>
   );
 }
