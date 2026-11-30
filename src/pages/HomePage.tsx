@@ -9,6 +9,7 @@ import { REFERENCE_MEDIA } from "../lib/referenceMedia";
 import FeaturedGrid from "../components/FeaturedGrid";
 import AboutStrip from "../components/AboutStrip";
 import DoodlesDesignSchoolHero from "../components/DoodlesDesignSchoolHero";
+import { SCHOOL_ENABLED } from "../lib/features";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -108,7 +109,7 @@ export default function HomePage() {
 
   return (
     <>
-      <DoodlesDesignSchoolHero />
+      {SCHOOL_ENABLED && <DoodlesDesignSchoolHero />}
 
       <section
         id="home"

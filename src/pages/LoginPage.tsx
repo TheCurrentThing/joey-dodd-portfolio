@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Navigate } from "react-router-dom";
 import { useAuth } from "../hooks/useAuth";
+import { SCHOOL_ENABLED } from "../lib/features";
 
 export default function LoginPage() {
   const { user, isAdmin, signIn, signOut } = useAuth();
@@ -40,13 +41,15 @@ export default function LoginPage() {
           <h2 className="mt-6 text-center text-3xl font-extrabold text-white">
             Sign in to manage the site
           </h2>
-          <p className="mt-3 text-center text-sm text-neutral-300">
-            This login is for site administration. Lesson members should use the separate{" "}
-            <a href="/learn/login" className="text-amber-300 underline-offset-4 hover:underline">
-              lesson member login
-            </a>
-            .
-          </p>
+          {SCHOOL_ENABLED && (
+            <p className="mt-3 text-center text-sm text-neutral-300">
+              This login is for site administration. Lesson members should use the separate{" "}
+              <a href="/learn/login" className="text-amber-300 underline-offset-4 hover:underline">
+                lesson member login
+              </a>
+              .
+            </p>
+          )}
         </div>
         {user && !isAdmin ? (
           <div className="space-y-4 rounded-lg border border-red-500/30 bg-red-950/30 p-6 text-center">

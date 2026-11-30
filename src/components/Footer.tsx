@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { SCHOOL_ENABLED } from "../lib/features";
 import {
   EnvelopeSimple,
   InstagramLogo,
@@ -38,7 +39,7 @@ export default function Footer() {
               {[
                 { label: "Home", href: "/" },
                 { label: "Portfolio", href: "/portfolio" },
-                { label: "Learn", href: "/learn" },
+                ...(SCHOOL_ENABLED ? [{ label: "Learn", href: "/learn" }] : []),
                 { label: "Contact", href: "/contact" },
               ].map((link) => (
                 <li key={link.href}>

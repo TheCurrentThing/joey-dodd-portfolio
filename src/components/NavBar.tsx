@@ -1,11 +1,12 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { List, X } from "@phosphor-icons/react";
+import { SCHOOL_ENABLED } from "../lib/features";
 
 const navLinks = [
   { label: "Home", href: "/" },
   { label: "Portfolio", href: "/portfolio" },
-  { label: "Learn", href: "/learn" },
+  ...(SCHOOL_ENABLED ? [{ label: "Learn", href: "/learn" }] : []),
   { label: "About", href: "/#about" },
   { label: "Contact", href: "/contact" },
 ];

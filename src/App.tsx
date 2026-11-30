@@ -1,4 +1,5 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Navigate, Routes, Route } from "react-router-dom";
+import { SCHOOL_ENABLED } from "./lib/features";
 import { AuthProvider } from "./hooks/useAuth";
 import { ProtectedRoute } from "./components/ProtectedRoute";
 import { SUPABASE_CONFIG_ERROR } from "./lib/supabase";
@@ -30,10 +31,16 @@ function AppContent() {
           <Route path="/portfolio/:slug" element={<ProjectDetailPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/login" element={<LoginPage />} />
-          <Route path="/learn" element={<LearnPage />} />
-          <Route path="/learn/login" element={<LearnLoginPage />} />
-          <Route path="/learn/community" element={<CommunityPage />} />
-          <Route path="/learn/module/:slug" element={<LessonModulePage />} />
+          {SCHOOL_ENABLED ? (
+            <>
+              <Route path="/learn" element={<LearnPage />} />
+              <Route path="/learn/login" element={<LearnLoginPage />} />
+              <Route path="/learn/community" element={<CommunityPage />} />
+              <Route path="/learn/module/:slug" element={<LessonModulePage />} />
+            </>
+          ) : (
+            <Route path="/learn/*" element={<Navigate to="/" replace />} />
+          )}
           <Route
             path="/admin"
             element={
