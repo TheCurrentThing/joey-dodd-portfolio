@@ -67,7 +67,7 @@ export default function PortfolioNavigation() {
           >
             Work <span aria-hidden="true">{open ? "−" : "+"}</span>
           </button>
-          <a href="#about">About</a>
+          <Link to="/#about">About</Link>
           {SCHOOL_ENABLED && <Link to="/learn">Learn</Link>}
           <Link to="/contact">Let’s talk</Link>
         </div>
@@ -80,7 +80,11 @@ export default function PortfolioNavigation() {
               {disciplines.map((discipline) => (
                 <li key={discipline}>
                   <Link
-                    to={`/?discipline=${discipline}#selected-work`}
+                    to={
+                      discipline === "All"
+                        ? "/portfolio"
+                        : `/portfolio?discipline=${discipline}`
+                    }
                     onFocus={() => setPreview(discipline)}
                     onPointerEnter={() => setPreview(discipline)}
                   >

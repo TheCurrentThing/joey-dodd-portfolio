@@ -1,5 +1,6 @@
 import { BrowserRouter, Navigate, Routes, Route, useLocation } from "react-router-dom";
 import PortfolioNavigation from "./components/redesign/PortfolioNavigation";
+import SiteFooter from "./components/redesign/SiteFooter";
 import { SCHOOL_ENABLED } from "./lib/features";
 import { AuthProvider } from "./hooks/useAuth";
 import { ProtectedRoute } from "./components/ProtectedRoute";
@@ -22,10 +23,12 @@ import NavBar from "./components/NavBar";
 import Footer from "./components/Footer";
 
 function AppContent() {
-  const isHomepage = useLocation().pathname === "/";
+  const { pathname } = useLocation();
+  // Pages already moved to the redesign; the rest keep the original chrome until they are redesigned.
+  const redesigned = pathname === "/" || pathname === "/portfolio" || pathname.startsWith("/portfolio/");
   return (
-    <div className="min-h-screen bg-gray-900 text-white">
-      {isHomepage ? <PortfolioNavigation /> : <NavBar />}
+    <div className={redesigned ? "redesign min-h-screen" : "min-h-screen bg-gray-900 text-white"}>
+      {redesigned ? <PortfolioNavigation /> : <NavBar />}
       <main id="main-content">
         <Routes>
           <Route path="/" element={<HomePage />} />
@@ -93,7 +96,7 @@ function AppContent() {
           />
         </Routes>
       </main>
-      {!isHomepage && <Footer />}
+      {redesigned ? <SiteFooter /> : <Footer />}
     </div>
   );
 }
