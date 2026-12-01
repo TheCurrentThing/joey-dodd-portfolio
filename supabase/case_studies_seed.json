@@ -565,7 +565,7 @@
     "slug": "kosaka-characters",
     "category": "3D / Game Art",
     "description": "Game-ready 3D characters for the Kosaka games: designs turned into clean, rigged models that share one skeleton and go straight into Unity.",
-    "thumbnail_url": "/case-studies/kosaka-characters/cast-kingcat.jpg",
+    "thumbnail_url": "/case-studies/kosaka-characters/cast-kingcat-upright.jpg",
     "case_study": {
       "role": "Art director and character designer: designs, every review and approval; models cleaned, rigged and posed through a scripted, AI-assisted Blender pipeline",
       "timeline": "Sep–Nov 2026, ongoing",
@@ -660,7 +660,7 @@
                 "caption": "Bobo the Monkey."
               },
               {
-                "image_url": "/case-studies/kosaka-characters/cast-kingcat.jpg",
+                "image_url": "/case-studies/kosaka-characters/cast-kingcat-upright.jpg",
                 "caption": "King Cat, with his paintbrush scepter."
               },
               {
