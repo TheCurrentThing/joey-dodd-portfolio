@@ -698,5 +698,155 @@
       },
       "outcome": "Seven characters are cleaned, painted and rigged on one skeleton, and every rig passed the same pose test. King Cat is in Kosaka World, Freddie hosts Pit Stop, and the residents race in Capsule Rush.\n\nThe pipeline stays the contract: a new character goes through the same cleanup, the same skeleton and the same pose test before it ships."
     }
+  },
+  {
+    "title": "LUCID",
+    "slug": "lucid",
+    "category": "3D / Game Art",
+    "description": "Characters for LUCID, a Roblox dream-horror game: a CRT-headed mannequin with five faces, and her deceptively warm counterpart, rigged so her clothes move on bones alone.",
+    "thumbnail_url": "/case-studies/lucid/monitor-head.jpg",
+    "case_study": {
+      "role": "Creator and art director: story, designs, every review; models cleaned, rigged and animated through a scripted, AI-assisted Blender pipeline",
+      "timeline": "Oct–Nov 2026, ongoing",
+      "platform": "Roblox",
+      "tools": [
+        "Blender (Python, headless)",
+        "Tripo (3D from concept art)",
+        "GPT image (texture painting)",
+        "Roblox Studio",
+        "AI-assisted modelling (Claude Code)"
+      ],
+      "live_url": "",
+      "summary": "LUCID is a story game about a man whose dreams start returning everything he buried. Its threats are mannequins with old CRT televisions for heads. I designed them and took each one from a generated 3D model to a game character: rebuilt, painted, rigged and animated for Roblox.",
+      "problem": "Generated models get the look across fast, but they arrive as scans: single-sided cloth, open joints, no UVs and no skeleton.\n\nRoblox adds a harder limit. It plays bone animation, with no cloth simulation, so a skirt, an apron and puffed sleeves all have to move with bones and still read as fabric.",
+      "process": [
+        {
+          "heading": "Two characters, one silhouette",
+          "body": "Both mannequins share the CRT head. The Monitor Head from Chapter 1 is deteriorated and threatening: chipped enamel, a frayed slip and a stalking walk. The Vintage Housewife is her opposite, inviting and deceptively maternal, in a red polka-dot dress and apron.\n\nThe two are kept as separate characters, so neither one is ever built over the other."
+        },
+        {
+          "heading": "Make the scan buildable",
+          "body": "Each figure is split into named pieces (bodice, collar, skirt, apron, sash, bows, arms, legs and shoes), and the single-sided cloth gets a 2.5 mm thickness so it holds up from any angle. Her neck was stretched 40% and the CRT seated on it by its socket, then the figure was scaled to the cast's 1 m height."
+        },
+        {
+          "heading": "UVs ready to paint",
+          "body": "The dress is cut along a dressmaker's seams, with no seam across the bust, and packed into one 4096 atlas at an even 25 px/cm. The layout goes out as outline sheets for painting with GPT image, and comes back on the model with every region in place.\n\nThree looks were painted and compared on the model: two florals and the red polka-dot dress that was chosen."
+        },
+        {
+          "heading": "Faces on a screen",
+          "body": "The Monitor Head's face is a separate glowing panel on the glass, so the game can swap it: Asleep, Smile, Delight, Glare and Scream. A cold light from the screen falls on her body, and the creepy walk and lunge were keyed to show the faces off."
+        },
+        {
+          "heading": "Cloth that moves on bones",
+          "body": "Twelve chains of skirt bones fan out around the waist and are solved against the legs, so the skirt drapes over a raised knee instead of cutting through it. Corrective bones hold the sleeve's cap and cuff as the arm rises, with no shape keys, so everything exports to Roblox.\n\nAn earlier version went through Roblox Studio with its cloth baked into the animation, keeping at least 15 mm between skirt and knee on every frame."
+        },
+        {
+          "heading": "Wear that tells the story",
+          "body": "The Monitor Head's maps were re-baked so the wear runs across every seam: fine cracks in the enamel, chips through to primer at the shoulders, elbows and knees, dust in the creases, and a faded slip with grime rising from the hem."
+        }
+      ],
+      "screens": [
+        {
+          "image_url": "/case-studies/lucid/monitor-head.jpg",
+          "caption": "The Monitor Head, glaring, in a dim room.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/lucid/monitor-head-faces.jpg",
+          "caption": "Her five faces: Asleep, Smile, Delight, Glare and Scream.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/lucid/monitor-head-walk.jpg",
+          "caption": "Key poses of her creepy walk.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/lucid/monitor-head-stress.jpg",
+          "caption": "The rig under stress: extreme poses checked before export.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/lucid/housewife-pieces.jpg",
+          "caption": "The Vintage Housewife split into named pieces, with the cloth given thickness.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/lucid/housewife-uv.jpg",
+          "caption": "Her UV layout, cut along dressmaker's seams.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/lucid/housewife-texture.jpg",
+          "caption": "The chosen red polka-dot texture, painted with GPT image and checked on the model.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/lucid/housewife-poses.jpg",
+          "caption": "The pose test on her rig.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/lucid/housewife-skirt-rig.jpg",
+          "caption": "Her skeleton and the twelve skirt chains with their weights.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/lucid/housewife-sleeves.jpg",
+          "caption": "Sleeve correctives: the arm raised, before and after.",
+          "device": "render"
+        }
+      ],
+      "gallery": {
+        "heading": "The cast",
+        "body": "The characters as they stand today, rendered from their production files.",
+        "groups": [
+          {
+            "heading": "The Monitor Head",
+            "images": [
+              {
+                "image_url": "/case-studies/lucid/face-asleep.jpg",
+                "caption": "Asleep."
+              },
+              {
+                "image_url": "/case-studies/lucid/face-smile.jpg",
+                "caption": "Smile."
+              },
+              {
+                "image_url": "/case-studies/lucid/face-delight.jpg",
+                "caption": "Delight."
+              },
+              {
+                "image_url": "/case-studies/lucid/face-glare.jpg",
+                "caption": "Glare."
+              },
+              {
+                "image_url": "/case-studies/lucid/face-scream.jpg",
+                "caption": "Scream."
+              }
+            ]
+          },
+          {
+            "heading": "The Vintage Housewife",
+            "images": [
+              {
+                "image_url": "/case-studies/lucid/housewife.jpg",
+                "caption": "The Vintage Housewife, textured and rigged."
+              }
+            ]
+          },
+          {
+            "heading": "The lazy river",
+            "images": [
+              {
+                "image_url": "/case-studies/lucid/river-duck.jpg",
+                "caption": "The rubber duck float, with its water cannon."
+              }
+            ]
+          }
+        ]
+      },
+      "outcome": "The Monitor Head is game-ready, with five faces, a creepy walk and a lunge. The Vintage Housewife is textured and rigged, with her sleeves solved; her skirt rig is next.\n\nBoth run on one pipeline, so each new dream character starts from a cleaned, paint-ready, Roblox-safe base."
+    }
   }
 ]
