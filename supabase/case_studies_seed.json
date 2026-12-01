@@ -1530,5 +1530,200 @@
       },
       "outcome": "The VR rig, head and hands, arm IK and comfort settings are built and tested on desktop, and a first Quest 3 run over Air Link was comfortable, with no nausea. The main mech and the Moth are rigged, posed and running in Roblox Studio, with the HUD system approved.\n\nCombat, destruction and the Quest 3 validation come next, each after its own approval."
     }
+  },
+  {
+    "title": "Grand Prix",
+    "slug": "grand-prix",
+    "category": "3D / Game Art",
+    "description": "A portrait phone lane racer: a pre-war K7 racer on a tour from New York at night to a Pittsburgh rail yard, Chicago's World's Fair and a kawaii town under Mt Fuji.",
+    "thumbnail_url": "/case-studies/grand-prix/tile-k7-cat.jpg",
+    "case_study": {
+      "role": "Creator and art director: concept, level and art direction, every review; built through a scripted, AI-assisted Blender and Unity pipeline",
+      "timeline": "Sep–Oct 2026",
+      "platform": "Phone, portrait (Unity)",
+      "tools": [
+        "Blender (Python, headless)",
+        "Unity 6 (URP)",
+        "Tripo (3D from concept art)",
+        "GPT image (concept art)",
+        "AI-assisted modelling and development (Claude Code)"
+      ],
+      "live_url": "",
+      "summary": "Grand Prix is a portrait phone racer with the pacing of an endless runner and the items of a kart game. Kosaka's cast drive pre-war grand-prix racers in cute proportions on a Great American Tour: New York at night, a Pittsburgh rail yard, Chicago's World's Fair and, last, across the Pacific, Kosaka's kawaii town under Mt Fuji.",
+      "problem": "A lane racer needs an endless street that never looks repeated, streamed in chunks fast enough for a phone, with every level in a different style. Each level also had to finish: a fixed-length run, a finish line and a reason to go on to the next stop.\n\nThe hero car had to feel like a real 1930s racer, made toy-like without losing its proportions.",
+      "process": [
+        {
+          "heading": "The K7",
+          "body": "The player's car started from a Tripo model of a vintage race car. Several bodies were tried before one was approved: its grille, headlamps, front axle and engine with its sweeping header pipes were locked as they were.\n\nThe rest was rebuilt around them: wheels, closed loops, the muffler, a UV map and a painted atlas, number 13 with コサカ down the side, then processed into game parts. In the concept, the cast's horned cat takes the wheel, scarf trailing in the wind."
+        },
+        {
+          "heading": "Streets that build themselves",
+          "body": "Levels are generated, not hand-placed. Seeded scripts in Blender build the New York blocks, corners and the elevated railway; in Unity the street streams in 159 m chunks, laying out blocks, crossings, parked cars, obstacles, ramps and coins as it goes, with branches down into a sewer and through a back alley."
+        },
+        {
+          "heading": "Four stops",
+          "body": "New York at night, 1930s Art Deco under real lights. The Pittsburgh rail yard with its locomotives, signal gantries and trestles. Chicago's World's Fair. And Kosaka's kawaii town in daylight, with Mt Fuji in place of a skyline.\n\nEach run is fixed-length with a finish gantry at 1,968 m. Finishing a stop, or collecting three postcards, unlocks the next one on the map."
+        },
+        {
+          "heading": "A kawaii town by the rules",
+          "body": "The kawaii town is held to a style bible built from reference images, with every rule tagged as measured, counted or observed. A shared Blender kit builds the shopping blocks, the fire station, the workshop, a civic set (clinic, police box, bathhouse and shrine) and a neighbourhood set, each scored against the bible before it ships.\n\nMaterials travel with the models as sidecar files, and Unity builds 121 materials from them."
+        },
+        {
+          "heading": "Concept art as the target",
+          "body": "Each stop was painted as a phone screen with the HUD in place, and the racers and power-ups were set out as one style sheet, so every level has a look to build toward."
+        }
+      ],
+      "screens": [
+        {
+          "image_url": "/case-studies/grand-prix/gp-screens.jpg",
+          "caption": "The game on a phone: the tour map, New York with the magnet, the rail yard and the kawaii town.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/grand-prix/gp-levels.jpg",
+          "caption": "All four stops at the finish: New York, Pittsburgh, Chicago and Kosaka.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/grand-prix/k7-concept.jpg",
+          "caption": "Concept: the horned cat in the K7.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/grand-prix/k7-model.jpg",
+          "caption": "The K7 in the game: grille, headlamps and engine kept from the approved front end.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/grand-prix/gp-stylesheet.jpg",
+          "caption": "The style sheet: racers, power-ups and the four stops.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/grand-prix/gp-concept-screens.jpg",
+          "caption": "Concept screens for each stop, with the HUD in place.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/grand-prix/kw-block.jpg",
+          "caption": "The kawaii town's shopping block.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/grand-prix/kw-fire.jpg",
+          "caption": "The fire station.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/grand-prix/kw-work.jpg",
+          "caption": "The workshop block.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/grand-prix/kw-civic.jpg",
+          "caption": "The civic set: clinic, police box, bathhouse and shrine.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/grand-prix/kw-neighborhood.jpg",
+          "caption": "The neighbourhood set, checked against the reference.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/grand-prix/kw-materials.jpg",
+          "caption": "The kawaii material board.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/grand-prix/nyc-blocks.jpg",
+          "caption": "New York blocks, generated from seeds.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/grand-prix/nyc-el.jpg",
+          "caption": "The elevated railway kit.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/grand-prix/nyc-skyline.jpg",
+          "caption": "The New York skyline.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/grand-prix/yard-kit.jpg",
+          "caption": "The rail yard kit: trestles, a water tower, signals and locomotives.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/grand-prix/yard-views.jpg",
+          "caption": "The rail yard from the kart.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/grand-prix/yard-street.jpg",
+          "caption": "Rail yard streets and crossings.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/grand-prix/early-street.jpg",
+          "caption": "An early pastel street pass.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/grand-prix/town-cars.jpg",
+          "caption": "The kawaii town's traffic: five Tripo cars processed into game parts.",
+          "device": "render"
+        }
+      ],
+      "gallery": {
+        "heading": "The cars",
+        "body": "Rendered from their production files, beside the concept.",
+        "groups": [
+          {
+            "heading": "The K7",
+            "images": [
+              {
+                "image_url": "/case-studies/grand-prix/tile-k7.jpg",
+                "caption": "The K7, three-quarter."
+              },
+              {
+                "image_url": "/case-studies/grand-prix/tile-k7-side.jpg",
+                "caption": "The K7, side."
+              },
+              {
+                "image_url": "/case-studies/grand-prix/tile-k7-cat.jpg",
+                "caption": "Concept: the horned cat in the K7."
+              }
+            ]
+          },
+          {
+            "heading": "Town traffic",
+            "images": [
+              {
+                "image_url": "/case-studies/grand-prix/tile-car-compactcar.jpg",
+                "caption": "Compact car."
+              },
+              {
+                "image_url": "/case-studies/grand-prix/tile-car-deliverytruck.jpg",
+                "caption": "Delivery truck."
+              },
+              {
+                "image_url": "/case-studies/grand-prix/tile-car-minipickup.jpg",
+                "caption": "Mini pickup."
+              },
+              {
+                "image_url": "/case-studies/grand-prix/tile-car-minivan.jpg",
+                "caption": "Mini van."
+              },
+              {
+                "image_url": "/case-studies/grand-prix/tile-car-offroad.jpg",
+                "caption": "Off-roader."
+              }
+            ]
+          }
+        ]
+      },
+      "outcome": "All four stops are finishable, with the K7 in every one, a finish line, results and unlocks on the tour map. The racer also lives on as a sit-down cabinet in Kosaka World's arcade."
+    }
   }
 ]
