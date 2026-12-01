@@ -1318,5 +1318,217 @@
       },
       "outcome": "The city level is a playable prototype on phone and desktop, with a Unity port and a cabinet in Kosaka World's arcade. Deep Sea runs end to end as a Unity slice for Android, its look frozen while it's profiled on a real phone. Canopy Kingdom's trees, river, village and landmarks are approved and packaged for its own Unity test."
     }
+  },
+  {
+    "title": "Kaiju Batoru",
+    "slug": "kaiju-batoru",
+    "category": "3D / Game Art",
+    "description": "First-person VR giant combat in Roblox: pilot a mech or become a kaiju in Kosaka Megacity. Rigged fighters, power attacks, an augmented-reality HUD and a city built to be fought in.",
+    "thumbnail_url": "/case-studies/kaiju-batoru/tile-battle-lava.jpg",
+    "case_study": {
+      "role": "Creator and game director: concept, design brief, art direction, every approval; models processed, rigged and animated through a scripted, AI-assisted Blender and Roblox Studio pipeline",
+      "timeline": "Oct–Nov 2026, ongoing",
+      "platform": "Roblox VR (Meta Quest 3) and desktop",
+      "tools": [
+        "Blender (Python, headless)",
+        "Tripo (3D from concept art)",
+        "Roblox Studio (Luau)",
+        "AI-assisted modelling and development (Claude Code)"
+      ],
+      "live_url": "",
+      "summary": "Kaiju Batoru is a first-person VR fighting game in Roblox, set in Kosaka Megacity. One player pilots a giant mech, the other is a kaiju, and the city is the arena. It's built phase by phase from my brief, with every step approved before the next begins.",
+      "problem": "Giant fighters in VR have to feel enormous, read clearly from your own eyes, and still run on a standalone headset inside Roblox's limits: 20,000 triangles a mesh, small texture maps and parts that cull with distance.\n\nThe fighters came from generated models: heavy, full of loose pieces and with no skeleton. They had to become armour that moves like hardware and a creature that strikes with weight.",
+      "process": [
+        {
+          "heading": "Mechs that move like hardware",
+          "body": "Each mech starts as a Tripo model. The Vanguard arrived at 48,961 triangles in 316 loose pieces; it was cut 35% with the helmet, hands and sharp edges protected, then cleaned and rigged rigidly piece by piece, the way the armour is built. Pistons and cables blend between two bones so nothing detaches as the joints turn.\n\nThe rule I set: rig to the hardware. When an arm wasn't built to bend a certain way, the joint was rebuilt from its own parts instead of being forced."
+        },
+        {
+          "heading": "Paint from the concept",
+          "body": "The Vanguard is painted from my scheme: olive and sand camouflage plate by plate, gunmetal joints, orange hydraulics, amber light at the visor, chest and back reactor, and battle wear on the edges, baked into four 1024 atlases. The mechs stay flat-shaded, so the armour reads hard."
+        },
+        {
+          "heading": "The main mech and the Moth",
+          "body": "The fighters I chose for the first battle keep their Tripo paint and are rigged for close combat: the main mech's hands close into a fist with knuckle correctives and a working thumb, and the Moth kaiju gets wings, claws, and repaired teeth and gums.\n\nBoth were prepared for Roblox, with faces rewound, real holes capped and a common scale, and checked in Studio for animation and load-in."
+        },
+        {
+          "heading": "Power that reads",
+          "body": "Attacks are posed to show their power: a staggered stance with the feet planted, hips that drive the strike and a follow-through. The mech's cross and the kaiju's claw swipe each land within about a second, built with shared two-bone IK and checked as pose sheets and in Studio.\n\nIn VR the player's own hands drive the arms; the body follows with a heavy delay, and the clips are for the AI opponent."
+        },
+        {
+          "heading": "A helmet, not a cockpit",
+          "body": "The pilot's HUD works like a transparent augmented-reality helmet: a clear 180° view, no dashboard along the bottom, and panels that follow the mech rather than the headset. It's a modular asset library with an adaptive critical layer, so warnings come closest to the eye."
+        },
+        {
+          "heading": "A city to fight in",
+          "body": "Arena 01 was greyboxed for combat first: a sunken plaza under a transit ring, a kinked avenue, flank alleys and two megatowers you can hide behind. The city kit follows Roblox's limits, with simple masses and detailed textures, warm dust haze, and monumental facades sized to be read from a fighter's eye 100 m up."
+        }
+      ],
+      "screens": [
+        {
+          "image_url": "/case-studies/kaiju-batoru/battle-lava.jpg",
+          "caption": "The main mech and the Moth kaiju under lava light: dark on the left with a rim, warm from below right.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kaiju-batoru/battle-scene.jpg",
+          "caption": "The first battle, posed and lit.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kaiju-batoru/battle-dramatic.jpg",
+          "caption": "The same clash under an open sky.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kaiju-batoru/battle-angles.jpg",
+          "caption": "The posed rigs from two sides.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kaiju-batoru/battle-concept.jpg",
+          "caption": "My concept and the posed rigs.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kaiju-batoru/power-mech.jpg",
+          "caption": "The mech's power cross, key by key.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kaiju-batoru/power-moth.jpg",
+          "caption": "The Moth's claw swipe, key by key.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kaiju-batoru/power-studio.jpg",
+          "caption": "Both attacks in Roblox Studio.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kaiju-batoru/moth-rig.jpg",
+          "caption": "The Moth's rig: arms, wings and roar poses.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kaiju-batoru/mainmech-first-look.jpg",
+          "caption": "The main mech, first look.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kaiju-batoru/mainmech-rig.jpg",
+          "caption": "The main mech's rig and test poses.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kaiju-batoru/mainmech-hands.jpg",
+          "caption": "The main mech's hands: open, half and fist.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kaiju-batoru/vanguard-paint.jpg",
+          "caption": "Mech 01, the Vanguard, in its final paint.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kaiju-batoru/vanguard-rig.jpg",
+          "caption": "The Vanguard's rig under stress poses.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kaiju-batoru/sentinel-poses.jpg",
+          "caption": "Mech 02, the Sentinel: guard, ready, brace and sweep strike.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kaiju-batoru/hud-states.jpg",
+          "caption": "The HUD's states in Studio, from normal to critical.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kaiju-batoru/hud-assets.jpg",
+          "caption": "The HUD asset library.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kaiju-batoru/hud-layout.jpg",
+          "caption": "The HUD layout over my concept painting.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kaiju-batoru/arena-greybox.jpg",
+          "caption": "Arena 01, the approved greybox.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kaiju-batoru/kit-k1.jpg",
+          "caption": "The city kit's first pieces.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kaiju-batoru/kit-materials.jpg",
+          "caption": "Materials and dust haze, from the fighter's eye.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kaiju-batoru/kit-facades.jpg",
+          "caption": "Monumental facade studies for the megatowers.",
+          "device": "render"
+        }
+      ],
+      "gallery": {
+        "heading": "The fighters",
+        "body": "Rendered from their production files.",
+        "groups": [
+          {
+            "heading": "The first battle",
+            "images": [
+              {
+                "image_url": "/case-studies/kaiju-batoru/tile-battle-lava.jpg",
+                "caption": "Lava light."
+              },
+              {
+                "image_url": "/case-studies/kaiju-batoru/tile-battle.jpg",
+                "caption": "The main mech against the Moth."
+              },
+              {
+                "image_url": "/case-studies/kaiju-batoru/tile-battle-wide.jpg",
+                "caption": "The clash, wide."
+              },
+              {
+                "image_url": "/case-studies/kaiju-batoru/tile-battle-reverse.jpg",
+                "caption": "The clash, reversed."
+              }
+            ]
+          },
+          {
+            "heading": "Fighters",
+            "images": [
+              {
+                "image_url": "/case-studies/kaiju-batoru/tile-mainmech.jpg",
+                "caption": "The main mech."
+              },
+              {
+                "image_url": "/case-studies/kaiju-batoru/tile-moth.jpg",
+                "caption": "The Moth kaiju, wings spread."
+              },
+              {
+                "image_url": "/case-studies/kaiju-batoru/tile-moth-wings.jpg",
+                "caption": "The Moth kaiju."
+              },
+              {
+                "image_url": "/case-studies/kaiju-batoru/tile-vanguard.jpg",
+                "caption": "The Vanguard."
+              },
+              {
+                "image_url": "/case-studies/kaiju-batoru/tile-vanguard-front.jpg",
+                "caption": "The Vanguard, front."
+              }
+            ]
+          }
+        ]
+      },
+      "outcome": "The VR rig, head and hands, arm IK and comfort settings are built and tested on desktop, and a first Quest 3 run over Air Link was comfortable, with no nausea. The main mech and the Moth are rigged, posed and running in Roblox Studio, with the HUD system approved.\n\nCombat, destruction and the Quest 3 validation come next, each after its own approval."
+    }
   }
 ]
