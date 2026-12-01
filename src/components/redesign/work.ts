@@ -1,5 +1,5 @@
 export type Discipline =
-  "All" | "Digital" | "Commercial" | "Illustration" | "Brand";
+  "All" | "Digital" | "Commercial" | "Illustration" | "Brand" | "3D";
 export type SelectedWork = {
   slug: string;
   title: string;
@@ -98,6 +98,7 @@ export const disciplines: Discipline[] = [
   "Commercial",
   "Illustration",
   "Brand",
+  "3D",
 ];
 export const disciplineLabels: Record<Discipline, string> = {
   All: "All work",
@@ -105,4 +106,5 @@ export const disciplineLabels: Record<Discipline, string> = {
   Commercial: "Commercial design",
   Illustration: "Art & illustration",
   Brand: "Brand experiences",
+  "3D": "3D & games",
 };

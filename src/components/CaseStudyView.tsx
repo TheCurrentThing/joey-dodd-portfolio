@@ -52,8 +52,8 @@ function DeviceFrame({
   );
 }
 
-/** Rows of screens: up to three phones, or two print pages (a spread), side by side. */
-const PER_ROW: Partial<Record<CaseStudyScreen["device"], number>> = { phone: 3, print: 2 };
+/** Rows of screens: up to three phones or renders (a sequence), or two print pages (a spread), side by side. */
+const PER_ROW: Partial<Record<CaseStudyScreen["device"], number>> = { phone: 3, print: 2, render: 3 };
 
 function groupScreens(screens: { screen: CaseStudyScreen; index: number }[]) {
   const rows: { screen: CaseStudyScreen; index: number }[][] = [];
@@ -99,6 +99,8 @@ export default function CaseStudyView({
     })),
   ];
   const galleryStart = caseStudy.screens.length;
+  // 3D work shows renders, not product screens
+  const allRenders = caseStudy.screens.length > 0 && caseStudy.screens.every((screen) => screen.device === "render");
   const meta = [
     { label: "Role", value: caseStudy.role },
     { label: "Timeline", value: caseStudy.timeline },
@@ -177,7 +179,8 @@ export default function CaseStudyView({
       {rows.length > 0 && (
         <section className="rd-shell rd-study-screens" aria-labelledby="screens-heading">
           <h2 id="screens-heading">
-            Key screens<span className="rd-period rd-period-accent">.</span>
+            {allRenders ? "The build" : "Key screens"}
+            <span className="rd-period rd-period-accent">.</span>
           </h2>
           {rows.map((row, rowIndex) => (
             <div key={rowIndex} className={`rd-study-row is-${row[0].screen.device} cols-${row.length}`}>

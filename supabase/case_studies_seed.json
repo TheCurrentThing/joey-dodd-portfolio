@@ -363,5 +363,201 @@
       },
       "outcome": "The Last Readers ships today as the core of Amplify's Boost Close Reading for grades 6–8, used for close-reading instruction, test preparation, homework, intervention and summer programs. The program holds Digital Promise's Research-Based Design and Learner Variability certifications.\n\nAround the story, teachers get a dashboard that shows where each student is struggling, and students get a practice mode with hundreds of authentic texts to keep sharpening the skills the books teach."
     }
+  },
+  {
+    "title": "Kosaka World",
+    "slug": "kosaka-world",
+    "category": "3D / Game Art",
+    "description": "A modular 3D town kit for Kosaka World: a measured style bible, a Blender kit that builds every building, and a pipeline into Unity.",
+    "thumbnail_url": "/case-studies/kosaka-world/hero-street.jpg",
+    "case_study": {
+      "role": "Art director: style bible, kit design and every review; models built through a scripted, AI-assisted Blender pipeline",
+      "timeline": "Sep–Nov 2026, ongoing",
+      "platform": "Unity 6 (URP), Windows",
+      "tools": [
+        "Blender (Python, headless)",
+        "Unity 6 URP",
+        "AI-assisted modelling (Claude Code)"
+      ],
+      "live_url": "",
+      "summary": "Kosaka World is the explorable town at the centre of the Kosaka games, where each game is an arcade cabinet in the game centre. I set the look of its streets in a measured style bible, then directed a modular 3D kit that builds every shop, house and landmark from shared parts and carries them into Unity.",
+      "problem": "The town needs dozens of buildings that read as one place: a Japanese neighbourhood shopping street of timber shops and tile roofs, compressed into a cute, two-storey scale. It is built by a very small team working alongside AI tools.\n\nModelled one by one, buildings drift in style and take months. The town needed rules that could be checked, and parts that could be reused.",
+      "process": [
+        {
+          "heading": "Measure the look first",
+          "body": "Before any modelling, 18 reference images became a style bible. Every rule carries its evidence: measured in pixels, counted across the set, or observed. Two storeys. A ground floor at about 40% of the height. One cream signboard per shop, its icon at the left end. Dark, cool tile roofs, and mauve paving, never grey.\n\nA nine-point check scores every asset against it. Any zero blocks the asset."
+        },
+        {
+          "heading": "Blockout, then primary, secondary and tertiary forms",
+          "body": "Each building is checked in order. The blockout tests the storey stack and the roof masses against the measured proportions. Secondary forms add the signboards, awnings, lanterns and window bands. Tertiary detail (shelf goods, chalkboards, pipes and pots) goes last and stays at street level, so it never hides a wrong primary form."
+        },
+        {
+          "heading": "One kit, many buildings",
+          "body": "The kit is code: shared parts and materials, and a generator for each building type. The same pieces make a shopping row, a shrine, a bathhouse, a police box, a clinic, a station, a ryokan and a parking garage, so a new building inherits the style instead of relearning it.\n\nThe lots are modular too: yards, gardens, driveways, alleys and street sections that snap to a shared frame."
+        },
+        {
+          "heading": "Materials that hold up close",
+          "body": "A material board compared procedural and tiled versions of each surface (timber, plaster, roof tile, corrugated metal, concrete and paving) before the tiled set rolled out across the kit, checked building by building. A scan for flickering, overlapping faces runs before every export."
+        },
+        {
+          "heading": "Into the town",
+          "body": "Each building exports to Unity with a small materials file beside it. An editor script builds the Unity materials from those files, so the colours survive every re-export. In Kosaka World the kit lays out the suburb, the station street, the player's shop and its back-room arcade."
+        }
+      ],
+      "screens": [
+        {
+          "image_url": "/case-studies/kosaka-world/hero-street.jpg",
+          "caption": "The suburb street in Kosaka World, in Unity, at golden hour.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kosaka-world/row-pass1.jpg",
+          "caption": "Shopping row, pass 1: the blockout, checked against the measured storey stack.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kosaka-world/row-pass2.jpg",
+          "caption": "Pass 2: secondary forms, with signboards, awnings, lanterns and window bands.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kosaka-world/row-pass3.jpg",
+          "caption": "Pass 3: tertiary dressing, kept at street level.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kosaka-world/shrine-pass1.jpg",
+          "caption": "The shrine, pass 1: torii, hall and the lot's masses.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kosaka-world/shrine-pass2.jpg",
+          "caption": "Pass 2: roofs, fences and the approach.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kosaka-world/shrine-final.jpg",
+          "caption": "Final: cherry trees, banners and lanterns.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kosaka-world/aerial.jpg",
+          "caption": "The suburb from above: kit buildings and lots on the valley floor, ringed by rice fields.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kosaka-world/street-cars.jpg",
+          "caption": "Street level, with the town cars.",
+          "device": "render"
+        },
+        {
+          "image_url": "/case-studies/kosaka-world/evening.jpg",
+          "caption": "The same street with the lantern-evening lighting.",
+          "device": "render"
+        }
+      ],
+      "gallery": {
+        "heading": "The kit",
+        "body": "Every building below is generated from the same kit and is in Kosaka World's Unity project, alongside the station, the player's shop and the arcade cabinets that hold the other Kosaka games.",
+        "groups": [
+          {
+            "heading": "Landmarks",
+            "images": [
+              {
+                "image_url": "/case-studies/kosaka-world/shrine-street.jpg",
+                "caption": "Shrine, from the street."
+              },
+              {
+                "image_url": "/case-studies/kosaka-world/sento.jpg",
+                "caption": "Sento (bathhouse)."
+              },
+              {
+                "image_url": "/case-studies/kosaka-world/koban.jpg",
+                "caption": "Koban (police box)."
+              },
+              {
+                "image_url": "/case-studies/kosaka-world/clinic.jpg",
+                "caption": "Clinic."
+              }
+            ]
+          },
+          {
+            "heading": "Neighbourhood",
+            "images": [
+              {
+                "image_url": "/case-studies/kosaka-world/train-station.jpg",
+                "caption": "Train station."
+              },
+              {
+                "image_url": "/case-studies/kosaka-world/ryokan.jpg",
+                "caption": "Ryokan."
+              },
+              {
+                "image_url": "/case-studies/kosaka-world/convenience-store.jpg",
+                "caption": "Convenience store."
+              },
+              {
+                "image_url": "/case-studies/kosaka-world/post-office.jpg",
+                "caption": "Post office."
+              },
+              {
+                "image_url": "/case-studies/kosaka-world/daycare.jpg",
+                "caption": "Daycare."
+              },
+              {
+                "image_url": "/case-studies/kosaka-world/auto-garage.jpg",
+                "caption": "Auto garage."
+              },
+              {
+                "image_url": "/case-studies/kosaka-world/warehouse.jpg",
+                "caption": "Warehouse."
+              },
+              {
+                "image_url": "/case-studies/kosaka-world/parking-structure.jpg",
+                "caption": "Parking garage."
+              }
+            ]
+          },
+          {
+            "heading": "In Kosaka World",
+            "images": [
+              {
+                "image_url": "/case-studies/kosaka-world/station.jpg",
+                "caption": "The station on Station Street."
+              },
+              {
+                "image_url": "/case-studies/kosaka-world/shop-cutaway.jpg",
+                "caption": "The player's shop, cut away."
+              },
+              {
+                "image_url": "/case-studies/kosaka-world/cab-pitstop.jpg",
+                "caption": "Pit Stop cabinet."
+              },
+              {
+                "image_url": "/case-studies/kosaka-world/cab-grandprix.jpg",
+                "caption": "Grand Prix sit-down cabinet."
+              },
+              {
+                "image_url": "/case-studies/kosaka-world/cab-fallingmonkey.jpg",
+                "caption": "Falling Monkey cabinet."
+              },
+              {
+                "image_url": "/case-studies/kosaka-world/cab-rocketbirdie.jpg",
+                "caption": "Rocket Birde cabinet."
+              },
+              {
+                "image_url": "/case-studies/kosaka-world/cab-earlybird.jpg",
+                "caption": "Early Bird cabinet."
+              },
+              {
+                "image_url": "/case-studies/kosaka-world/fuji.jpg",
+                "caption": "The town toward Mt Fuji at golden hour."
+              }
+            ]
+          }
+        ]
+      },
+      "outcome": "Fifty-six kit pieces (fifteen buildings, eight house types and the lot pieces) plus thirty-two pieces for the player's shop are in Kosaka World's Unity project. Together they make its first walkable streets.\n\nThe style bible stays the contract: a new piece is scored against it before it ships."
+    }
   }
 ]

@@ -6,7 +6,7 @@ import type { CaseStudy, CaseStudyScreen } from "../../types/project";
 
 const inputClass =
   "w-full rounded border border-neutral-600 bg-neutral-800 px-3 py-2 text-sm text-white focus:border-amber-500 focus:outline-none";
-const DEVICES: CaseStudyScreen["device"][] = ["desktop", "phone", "tablet", "print"];
+const DEVICES: CaseStudyScreen["device"][] = ["desktop", "phone", "tablet", "print", "render"];
 
 function move<T>(list: T[], index: number, delta: number) {
   const next = [...list];

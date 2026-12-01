@@ -15,6 +15,7 @@ const CATEGORY_DISCIPLINE: Record<string, Field> = {
   "character design": "Illustration",
   "concept art": "Illustration",
   "personal work": "Illustration",
+  "3d / game art": "3D",
 };
 
 function categoryDiscipline(project: Project): Field {

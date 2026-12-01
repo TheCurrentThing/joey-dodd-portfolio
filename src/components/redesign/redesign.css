@@ -1485,6 +1485,14 @@
   box-shadow: 0 24px 50px -22px #18181866;
 }
 
+/* 3D renders and in-engine captures: no device, just the image */
+.rd-device-render {
+  border-radius: 4px;
+  overflow: hidden;
+  background: #181818;
+  box-shadow: 0 24px 50px -26px #18181866;
+}
+
 /* Lightbox */
 .redesign.rd-lightbox {
   position: fixed;

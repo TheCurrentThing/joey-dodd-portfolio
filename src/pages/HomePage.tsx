@@ -305,7 +305,9 @@ export default function HomePage() {
           role="group"
           aria-label="Filter selected work"
         >
-          {disciplines.map((discipline) => (
+          {disciplines
+            .filter((discipline) => discipline === "All" || selectedWork.some((work) => workDisciplines(work).includes(discipline)))
+            .map((discipline) => (
             <button
               key={discipline}
               aria-pressed={active === discipline}

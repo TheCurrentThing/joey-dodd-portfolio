@@ -16,7 +16,7 @@ export type Project = {
 export type CaseStudyScreen = {
   image_url: string;
   caption: string;
-  device: "desktop" | "phone" | "tablet" | "print";
+  device: "desktop" | "phone" | "tablet" | "print" | "render";
 };
 
 /** A titled block of the story (a process step, a decision...). */
